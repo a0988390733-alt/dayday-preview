@@ -793,6 +793,13 @@
     display: none !important;
   }
 
+  @media (max-width: 767.98px) {
+    [data-finance-layer="page"] h3 {
+      font-size: 1.125rem;
+      line-height: 1.5rem;
+    }
+  }
+
   :where(button, a[href], summary, [role="button"], [role="tab"], [role="menuitem"], input[type="submit"], input[type="button"], input[type="reset"], label:has(input[type="checkbox"], input[type="radio"])) {
     -webkit-tap-highlight-color: transparent;
     touch-action: manipulation;
@@ -3492,10 +3499,6 @@
 
   .max-w-\[min\(480px\,calc\(100vw-48px\)\)\] {
     max-width: min(480px, 100vw - 48px);
-  }
-
-  .max-w-\[min\(960px\,100\%\)\] {
-    max-width: min(960px, 100%);
   }
 
   .max-w-full {
@@ -10721,6 +10724,10 @@
     padding-right: calc(var(--spacing) * 0);
   }
 
+  .last\:pb-0:last-child {
+    padding-bottom: calc(var(--spacing) * 0);
+  }
+
   .odd\:bg-white:nth-child(odd) {
     background-color: var(--color-white);
   }
@@ -12680,14 +12687,170 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:absolute {
+      position: absolute;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:relative {
+      position: relative;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:top-0 {
+      top: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:left-1 {
+      left: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-1 {
+      order: 1;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-2 {
+      order: 2;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-3 {
+      order: 3;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-4 {
+      order: 4;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-5 {
+      order: 5;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-6 {
+      order: 6;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-7 {
+      order: 7;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:col-span-2 {
+      grid-column: span 2 / span 2;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mx-4 {
+      margin-inline: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:my-6 {
+      margin-block: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-0 {
+      margin-top: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-1 {
+      margin-top: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-2 {
+      margin-top: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:mt-3\.5 {
       margin-top: calc(var(--spacing) * 3.5);
     }
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:mt-4 {
+      margin-top: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-6 {
+      margin-top: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mb-0\! {
+      margin-bottom: calc(var(--spacing) * 0) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:mb-3\.5 {
       margin-bottom: calc(var(--spacing) * 3.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mb-4 {
+      margin-bottom: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:ml-\[calc\(50\%-50vw\)\] {
+      margin-left: calc(50% - 50vw);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:ml-auto {
+      margin-left: auto;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:block {
+      display: block;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:contents {
+      display: contents;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex {
+      display: flex;
     }
   }
 
@@ -12704,20 +12867,44 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:max-h-\[92px\] {
+      max-height: 92px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:min-h-0 {
+      min-height: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:min-h-11 {
       min-height: calc(var(--spacing) * 11);
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:w-\[920px\] {
-      width: 920px;
+    .max-md\:min-h-\[168px\] {
+      min-height: 168px;
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:w-\[1040px\] {
-      width: 1040px;
+    .max-md\:w-10 {
+      width: calc(var(--spacing) * 10);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:w-\[72px\] {
+      width: 72px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:w-\[76px\] {
+      width: 76px;
     }
   }
 
@@ -12728,8 +12915,8 @@
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:w-max {
-      width: max-content;
+    .max-md\:w-screen {
+      width: 100vw;
     }
   }
 
@@ -12746,8 +12933,20 @@
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:min-w-full {
-      min-width: 100%;
+    .max-md\:shrink-0 {
+      flex-shrink: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:basis-full {
+      flex-basis: 100%;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:grid-flow-row-dense {
+      grid-auto-flow: row dense;
     }
   }
 
@@ -12764,8 +12963,92 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:grid-cols-2\! {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:grid-cols-\[minmax\(0\,1fr\)\] {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex-col {
+      flex-direction: column;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex-col\! {
+      flex-direction: column !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex-wrap {
+      flex-wrap: wrap;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-baseline {
+      align-items: baseline;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-center {
+      align-items: center;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-start {
+      align-items: flex-start;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-stretch {
+      align-items: stretch;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-stretch\! {
+      align-items: stretch !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:justify-between {
+      justify-content: space-between;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:gap-0 {
       gap: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-0\.5 {
+      gap: calc(var(--spacing) * .5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-1 {
+      gap: calc(var(--spacing) * 1);
     }
   }
 
@@ -12776,20 +13059,144 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:gap-3 {
+      gap: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-4 {
+      gap: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-4\! {
+      gap: calc(var(--spacing) * 4) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-6 {
+      gap: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-8 {
+      gap: calc(var(--spacing) * 8);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where(.max-md\:space-y-2 > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where(.max-md\:space-y-6 > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-x-3 {
+      column-gap: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-y-1 {
+      row-gap: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-y-4 {
+      row-gap: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-y-6 {
+      row-gap: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where(.max-md\:divide-\[var\(--border\)\] > :not(:last-child)) {
+      border-color: var(--border);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:overflow-hidden {
       overflow: hidden;
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:overflow-x-auto {
-      overflow-x: auto;
+    .max-md\:overflow-visible {
+      overflow: visible;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:overflow-y-auto {
+      overflow-y: auto;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-\[12px\] {
+      border-radius: 12px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-\[12px\]\! {
+      border-radius: 12px !important;
     }
   }
 
   @media not (min-width: 48rem) {
     .max-md\:rounded-\[14px\] {
       border-radius: 14px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-lg {
+      border-radius: var(--radius-lg);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-none {
+      border-radius: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-none\! {
+      border-radius: 0 !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-xl {
+      border-radius: var(--radius-xl);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-xl\! {
+      border-radius: var(--radius-xl) !important;
     }
   }
 
@@ -12801,9 +13208,37 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:border-0 {
+      border-style: var(--tw-border-style);
+      border-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-0\! {
+      border-style: var(--tw-border-style) !important;
+      border-width: 0 !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-x-0 {
+      border-inline-style: var(--tw-border-style);
+      border-inline-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:border-t {
       border-top-style: var(--tw-border-style);
       border-top-width: 1px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-b-0 {
+      border-bottom-style: var(--tw-border-style);
+      border-bottom-width: 0;
     }
   }
 
@@ -12814,8 +13249,56 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:border-\[var\(--border\)\]\! {
+      border-color: var(--border) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:border-slate-100 {
       border-color: var(--color-slate-100);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-slate-300 {
+      border-color: var(--color-slate-300);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-transparent {
+      border-color: #0000;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-\[var\(--background\)\] {
+      background-color: var(--background);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-\[var\(--card\)\] {
+      background-color: var(--card);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-\[var\(--card\)\]\! {
+      background-color: var(--card) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-transparent {
+      background-color: #0000;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-transparent\! {
+      background-color: #0000 !important;
     }
   }
 
@@ -12826,8 +13309,50 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:p-0 {
+      padding: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:p-0\! {
+      padding: calc(var(--spacing) * 0) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:p-3\.5 {
       padding: calc(var(--spacing) * 3.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:p-4 {
+      padding: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:p-4\! {
+      padding: calc(var(--spacing) * 4) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:px-1\.5 {
+      padding-inline: calc(var(--spacing) * 1.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:px-2 {
+      padding-inline: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:px-3 {
+      padding-inline: calc(var(--spacing) * 3);
     }
   }
 
@@ -12838,8 +13363,44 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:px-4 {
+      padding-inline: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-1 {
+      padding-block: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-2 {
+      padding-block: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-3 {
+      padding-block: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:py-3\.5 {
       padding-block: calc(var(--spacing) * 3.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-4 {
+      padding-block: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-\[9px\] {
+      padding-block: 9px;
     }
   }
 
@@ -12850,8 +13411,83 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:pt-2 {
+      padding-top: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pt-4 {
+      padding-top: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pt-6 {
+      padding-top: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pr-4 {
+      padding-right: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pb-0 {
+      padding-bottom: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pb-3 {
+      padding-bottom: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pb-4 {
+      padding-bottom: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pl-0 {
+      padding-left: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pl-12 {
+      padding-left: calc(var(--spacing) * 12);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:text-right {
       text-align: right;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-2xl {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-base {
+      font-size: var(--text-base);
+      line-height: var(--tw-leading, var(--text-base--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-lg {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
     }
   }
 
@@ -12863,20 +13499,183 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:text-sm\! {
+      font-size: var(--text-sm) !important;
+      line-height: var(--tw-leading, var(--text-sm--line-height)) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-xs\! {
+      font-size: var(--text-xs) !important;
+      line-height: var(--tw-leading, var(--text-xs--line-height)) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:text-\[15px\] {
       font-size: 15px;
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:\[background\:linear-gradient\(to_left\,\#fff_40\%\,transparent\)_right_center\/32px_100\%_no-repeat_local\,radial-gradient\(farthest-side_at_100\%_50\%\,rgb\(0_0_0\/0\.18\)\,transparent\)_right_center\/12px_100\%_no-repeat_scroll\,\#fff\] {
-      background: linear-gradient(to left, #fff 40%, #0000) 100% / 32px 100% no-repeat local, radial-gradient(farthest-side at 100%, #0000002e, #0000) 100% / 12px 100% no-repeat, #fff;
+    .max-md\:leading-5 {
+      --tw-leading: calc(var(--spacing) * 5);
+      line-height: calc(var(--spacing) * 5);
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:\[background\:linear-gradient\(to_left\,var\(--background\)_40\%\,transparent\)_right_center\/32px_100\%_no-repeat_local\,radial-gradient\(farthest-side_at_100\%_50\%\,rgb\(0_0_0\/0\.18\)\,transparent\)_right_center\/12px_100\%_no-repeat_scroll\] {
-      background: linear-gradient(to left,var(--background) 40%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,#0000002e,transparent) right center/12px 100% no-repeat scroll;
+    .max-md\:leading-6 {
+      --tw-leading: calc(var(--spacing) * 6);
+      line-height: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:leading-7 {
+      --tw-leading: calc(var(--spacing) * 7);
+      line-height: calc(var(--spacing) * 7);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:leading-8 {
+      --tw-leading: calc(var(--spacing) * 8);
+      line-height: calc(var(--spacing) * 8);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:font-bold {
+      --tw-font-weight: var(--font-weight-bold);
+      font-weight: var(--font-weight-bold);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:font-semibold {
+      --tw-font-weight: var(--font-weight-semibold);
+      font-weight: var(--font-weight-semibold);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:wrap-normal {
+      overflow-wrap: normal;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:whitespace-normal {
+      white-space: normal;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:whitespace-nowrap {
+      white-space: nowrap;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-\[\#5f6673\] {
+      color: #5f6673;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-\[var\(--foreground\)\] {
+      color: var(--foreground);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-\[var\(--muted\)\] {
+      color: var(--muted);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-emerald-800 {
+      color: var(--color-emerald-800);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-slate-950 {
+      color: var(--color-slate-950);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:tabular-nums {
+      --tw-numeric-spacing: tabular-nums;
+      font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:shadow-none {
+      --tw-shadow: 0 0 #0000;
+      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :is(.max-md\:\*\:w-full > *) {
+      width: 100%;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:mr-1:before {
+      content: var(--tw-content);
+      margin-right: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:shrink-0:before {
+      content: var(--tw-content);
+      flex-shrink: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:text-left:before {
+      content: var(--tw-content);
+      text-align: left;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:text-sm:before {
+      content: var(--tw-content);
+      font-size: var(--text-sm);
+      line-height: var(--tw-leading, var(--text-sm--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:font-normal:before {
+      content: var(--tw-content);
+      --tw-font-weight: var(--font-weight-normal);
+      font-weight: var(--font-weight-normal);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:text-\[var\(--muted\)\]:before {
+      content: var(--tw-content);
+      color: var(--muted);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:content-\[attr\(data-label\)\]:before {
+      --tw-content: attr(data-label);
+      content: var(--tw-content);
     }
   }
 
@@ -12884,6 +13683,50 @@
     .max-md\:first\:border-t-0:first-child {
       border-top-style: var(--tw-border-style);
       border-top-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:last\:border-b-0:last-child {
+      border-bottom-style: var(--tw-border-style);
+      border-bottom-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:empty\:hidden:empty {
+      display: none;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:disabled\:invisible:disabled {
+      visibility: hidden;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:rounded-lg {
+      border-radius: var(--radius-lg);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:border-transparent {
+      border-color: #0000;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:bg-\[var\(--background\)\] {
+      background-color: var(--background);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:shadow-none {
+      --tw-shadow: 0 0 #0000;
+      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
     }
   }
 
@@ -14959,6 +15802,38 @@
     width: calc(var(--spacing) * 5);
   }
 
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:block strong {
+      display: block;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:text-lg strong {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:leading-6 strong {
+      --tw-leading: calc(var(--spacing) * 6);
+      line-height: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:wrap-normal strong {
+      overflow-wrap: normal;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:whitespace-nowrap strong {
+      white-space: nowrap;
+    }
+  }
+
   .\[\&_svg\]\:h-6 svg {
     height: calc(var(--spacing) * 6);
   }
@@ -14983,6 +15858,12 @@
     width: 18px !important;
   }
 
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_textarea\]\:basis-full textarea {
+      flex-basis: 100%;
+    }
+  }
+
   .\[\&\:\:-webkit-details-marker\]\:hidden::-webkit-details-marker {
     display: none;
   }
@@ -14995,12 +15876,80 @@
     flex-wrap: wrap;
   }
 
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:rounded-lg > * {
+      border-radius: var(--radius-lg);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:rounded-xl\! > * {
+      border-radius: var(--radius-xl) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:bg-\[var\(--background\)\]\! > * {
+      background-color: var(--background) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:p-4\! > * {
+      padding: calc(var(--spacing) * 4) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:px-2 > * {
+      padding-inline: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:px-3 > * {
+      padding-inline: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:py-2 > * {
+      padding-block: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\:last-child\]\:col-span-2 > :last-child {
+      grid-column: span 2 / span 2;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\:last-child\:nth-child\(odd\)\]\:col-span-2 > :last-child:nth-child(odd) {
+      grid-column: span 2 / span 2;
+    }
+  }
+
   .\[\&\>button\]\:w-full > button {
     width: 100%;
   }
 
   .\[\&\>div\>button\]\:w-full > div > button {
     width: 100%;
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>h1\]\:text-lg > h1 {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>h1\]\:leading-6 > h1 {
+      --tw-leading: calc(var(--spacing) * 6);
+      line-height: calc(var(--spacing) * 6);
+    }
   }
 
   button:disabled:where(:not([aria-busy="true"])), input:where([type="submit"], [type="button"], [type="reset"]):disabled:where(:not([aria-busy="true"])), [aria-disabled="true"]:where(:not([aria-busy="true"])) {
@@ -15116,6 +16065,31 @@ body {
 
   body {
     overflow-wrap: anywhere;
+  }
+
+  [data-finance-layer="page"] {
+    --muted: #5f6673;
+    --text-xs: .875rem;
+    --text-xs--line-height: 1.25rem;
+    --text-sm: 1rem;
+    --text-sm--line-height: 1.5rem;
+    --text-xl: 1.125rem;
+    --text-xl--line-height: 1.5rem;
+    --text-4xl: 1.5rem;
+    --text-4xl--line-height: 2rem;
+  }
+
+  [data-finance-layer="page"] :is(.text-\[8px\], .text-\[9px\], .text-\[10px\], .text-\[11px\]) {
+    font-size: .75rem;
+    line-height: 1rem;
+  }
+
+  [data-finance-layer="page"] .text-slate-400 {
+    color: var(--color-slate-500);
+  }
+
+  [data-finance-layer="page"] .text-slate-500 {
+    color: var(--color-slate-600);
   }
 }
 
@@ -16294,9 +17268,9 @@ html[data-cc-style="craft"] .cc-page-canvas {
 <style>
 html,body{background:var(--background,#f5f5f7)}
 .ddshow-content{padding-top:48px;padding-bottom:calc(56px + env(safe-area-inset-bottom, 0px))}
-.ddshow-content>main,.ddshow-content>[data-preview-page]>main{padding-left:16px!important;padding-right:16px!important}
 .ddshow-content .min-h-screen{min-height:0!important}
-.ddshow-content .truncate{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere}
+.ddshow-content>main{padding-top:24px!important;padding-bottom:24px!important}
+.ddshow-content [role=dialog][data-finance-page]>header:first-child{padding-top:0!important}
 .ddshow-content :is(a,button,input,select,textarea,label,summary,option,[role=button],[role=link],[role=tab],[role=checkbox],[role=radio],[role=switch],[role=menuitem],[role=option],[tabindex],[contenteditable]){pointer-events:none!important;cursor:default!important}
 .ddshow-content [data-ddshow-scroll]{pointer-events:auto!important}
 </style>
@@ -16320,7 +17294,7 @@ html,body{background:var(--background,#f5f5f7)}
 </head>
 <body class="antialiased">
 <nav class="ddshow-bar ddshow-top" aria-label="頁面切換"><a class="ddshow-btn" href="index.html">← 目錄</a><span class="ddshow-center"><span class="ddshow-name">繳費單</span><span class="ddshow-count">4 / 21</span></span></nav>
-<div class="ddshow-content"><div data-preview-page="bills"><main class="mx-auto grid w-full max-w-[1400px] grid-cols-[minmax(0,1fr)] gap-2 px-4 pb-12 pt-6"><header class="grid gap-1"><div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2"><h1 class="text-xl font-semibold leading-7" data-ddshow-title="">繳費單</h1><div class="flex flex-wrap items-center gap-2"><select aria-label="月份" class="h-11 rounded-lg border border-[var(--border)] bg-white px-3 text-sm leading-5 text-slate-900 disabled:opacity-50" data-testid="bills-period" tabindex="-1"><option value="2027-01" selected="">116 年 1 月</option><option value="2026-12">115 年 12 月</option><option value="2026-11">115 年 11 月</option><option value="2026-10">115 年 10 月</option><option value="2026-09">115 年 9 月</option><option value="2026-08">115 年 8 月</option><option value="2026-07">115 年 7 月</option><option value="2026-06">115 年 6 月</option><option value="2026-05">115 年 5 月</option><option value="2026-04">115 年 4 月</option><option value="2026-03">115 年 3 月</option><option value="2026-02">115 年 2 月</option><option value="2026-01">115 年 1 月</option><option value="2025-12">114 年 12 月</option></select><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] text-sm min-h-11 px-4" data-testid="bills-fetch" tabindex="-1">從合庫拿繳費單</button><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] text-sm min-h-11 px-4" data-testid="bills-find" tabindex="-1">找 LINE 住戶</button><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 bg-[var(--primary)] text-white hover:bg-[var(--primary-hover)] text-sm min-h-11 px-4" data-testid="bills-send" tabindex="-1">傳送勾選的 10 張</button></div></div></header><textarea aria-label="要附的話" maxlength="500" rows="2" class="w-full max-w-[640px] resize-y rounded-lg border border-[var(--border)] bg-white px-3 py-2 text-sm leading-5 text-slate-900 disabled:opacity-60" data-testid="bills-text" readonly="" tabindex="-1" style="overflow: hidden !important; resize: none !important;">您好，這個檔案是116年1月的繳費單，謝謝。</textarea><div class="grid grid-cols-[minmax(0,1fr)_360px] items-start gap-6 max-md:grid-cols-1"><div class="md:contents max-md:overflow-x-auto max-md:[background:linear-gradient(to_left,var(--background)_40%,transparent)_right_center/32px_100%_no-repeat_local,radial-gradient(farthest-side_at_100%_50%,rgb(0_0_0/0.18),transparent)_right_center/12px_100%_no-repeat_scroll]" data-testid="bills-table-scroll" data-ddshow-scroll=""><table class="w-full max-w-[1120px] table-fixed border-collapse text-sm leading-5 max-md:w-[1040px] max-md:max-w-none"><colgroup><col class="w-12"><col class="w-12"><col class="w-24"><col class="w-36"><col><col class="w-24"><col class="w-28"><col class="w-72"></colgroup><thead class="sticky top-0 z-10 bg-[var(--background)]"><tr><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] h-9 text-left font-semibold text-[var(--muted)]"></th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] h-9 text-left font-semibold text-[var(--muted)]">序號</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] h-9 text-left font-semibold text-[var(--muted)]">戶號</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] h-9 text-left font-semibold text-[var(--muted)]">發送類別</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] h-9 text-left font-semibold text-[var(--muted)]">要傳給誰</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] h-9 text-left font-semibold text-[var(--muted)]">傳過繳費單</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] h-9 text-left font-semibold text-[var(--muted)]">最後講話</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] h-9 text-left font-semibold text-[var(--muted)]">狀態</th></tr></thead><tbody><tr data-testid="bills-row" data-customer="D0001" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 A棟 2 樓之 1 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">1</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">A棟 2 樓之 1</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">陳先生 A2-1</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/2</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-emerald-700" data-testid="bills-status">已傳</td></tr><tr data-testid="bills-row" data-customer="D0002" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 A棟 2 樓之 2 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">2</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">A棟 2 樓之 2</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">王太太 A2-2</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/3</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-emerald-700" data-testid="bills-status">已傳</td></tr><tr data-testid="bills-row" data-customer="D0003" data-selected="true" tabindex="-1" class="bg-blue-50 cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" aria-label="傳 A棟 3 樓之 1 的繳費單" class="size-5" data-testid="bills-check" checked="" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">3</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">A棟 3 樓之 1</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">林小姐 A3-1</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/4</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">有 PDF</td></tr><tr data-testid="bills-row" data-customer="D0004" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" aria-label="傳 A棟 3 樓之 2 的繳費單" class="size-5" data-testid="bills-check" checked="" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">4</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">A棟 3 樓之 2</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">張先生 A3-2</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/5</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">有 PDF</td></tr><tr data-testid="bills-row" data-customer="D0005" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" aria-label="傳 A棟 5 樓之 1 的繳費單" class="size-5" data-testid="bills-check" checked="" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">5</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">A棟 5 樓之 1</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">李小姐 A5-1</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/6</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">有 PDF</td></tr><tr data-testid="bills-row" data-customer="D0006" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" aria-label="傳 A棟 5 樓之 2 的繳費單" class="size-5" data-testid="bills-check" checked="" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">6</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">A棟 5 樓之 2</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">黃先生 A5-2</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/7</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">有 PDF</td></tr><tr data-testid="bills-row" data-customer="D0007" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" aria-label="傳 A棟 6 樓之 1 的繳費單" class="size-5" data-testid="bills-check" checked="" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">7</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">A棟 6 樓之 1</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">吳太太 A6-1</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/8</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">有 PDF</td></tr><tr data-testid="bills-row" data-customer="D0008" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" aria-label="傳 B棟 2 樓之 1 的繳費單" class="size-5" data-testid="bills-check" checked="" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">8</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">B棟 2 樓之 1</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">劉先生 B2-1</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/9</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">有 PDF</td></tr><tr data-testid="bills-row" data-customer="D0009" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" aria-label="傳 B棟 2 樓之 2 的繳費單" class="size-5" data-testid="bills-check" checked="" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">9</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">B棟 2 樓之 2</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">蔡小姐 B2-2</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/10</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">有 PDF</td></tr><tr data-testid="bills-row" data-customer="D0010" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" aria-label="傳 B棟 3 樓之 1 的繳費單" class="size-5" data-testid="bills-check" checked="" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">10</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">B棟 3 樓之 1</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">楊先生 B3-1</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/2</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">有 PDF</td></tr><tr data-testid="bills-row" data-customer="D0011" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" aria-label="傳 B棟 3 樓之 2 的繳費單" class="size-5" data-testid="bills-check" checked="" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">11</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">B棟 3 樓之 2</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">許太太 B3-2</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/3</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">有 PDF</td></tr><tr data-testid="bills-row" data-customer="D0012" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" aria-label="傳 B棟 5 樓之 1 的繳費單" class="size-5" data-testid="bills-check" checked="" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">12</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">B棟 5 樓之 1</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">鄭先生 B5-1</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span class="text-emerald-700" data-testid="bills-sent-at">11/20</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">12/4</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">有 PDF</td></tr><tr data-testid="bills-row" data-customer="D0013" class=" "><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 B棟 5 樓之 2 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">13</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">B棟 5 樓之 2</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">已經繳了</td></tr><tr data-testid="bills-row" data-customer="D0014" tabindex="-1" class=" cursor-pointer hover:bg-slate-50"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" aria-label="傳 B棟 6 樓之 1 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">14</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]">B棟 6 樓之 1</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]">06Line</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:anywhere]"><span class="text-slate-900" data-testid="bills-name">周先生 B6-1</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)]"><span data-testid="bills-last">3/2</span><span class="ml-2 text-amber-700" data-testid="bills-stale">超過半年</span></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] [overflow-wrap:break-word] text-slate-900" data-testid="bills-status">有 PDF</td></tr></tbody></table></div><div class="flex min-w-0 flex-col items-start gap-4" data-testid="bills-preview"><div class="relative inline-block max-w-full select-none border border-slate-300 align-top" data-testid="stamp-canvas"><picture class="block"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%221131%22%20viewBox%3D%220%200%20800%201131%22%3E%3Crect%20width%3D%22800%22%20height%3D%221131%22%20fill%3D%22%23ffffff%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%2292%22%20font-size%3D%2234%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20text-anchor%3D%22middle%22%20font-weight%3D%22700%22%3E%E6%99%B4%E5%B7%9D%E7%A4%BE%E5%8D%80%E7%AE%A1%E7%90%86%E5%A7%94%E5%93%A1%E6%9C%83%3C%2Ftext%3E%3Ctext%20x%3D%22400%22%20y%3D%22140%22%20font-size%3D%2226%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20text-anchor%3D%22middle%22%3E%E7%AE%A1%E7%90%86%E8%B2%BB%E7%B9%B3%E8%B2%BB%E5%96%AE%3C%2Ftext%3E%3Ctext%20x%3D%22740%22%20y%3D%2260%22%20font-size%3D%2220%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20%20text-anchor%3D%22end%22%20fill%3D%22%23c81e1e%22%3E%E7%A4%BA%E7%AF%84%E7%94%A8%3C%2Ftext%3E%3Crect%20x%3D%2260%22%20y%3D%22188%22%20width%3D%22680%22%20height%3D%22340%22%20fill%3D%22none%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2288%22%20y%3D%22232%22%20font-size%3D%2224%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20%3E%E6%88%B6%E8%99%9F%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22232%22%20font-size%3D%2226%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20%3EA%E6%A3%9F%203%20%E6%A8%93%E4%B9%8B%201%3C%2Ftext%3E%3Cline%20x1%3D%2260%22%20y1%3D%22252%22%20x2%3D%22740%22%20y2%3D%22252%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2288%22%20y%3D%22288%22%20font-size%3D%2224%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20%3E%E5%A7%93%E5%90%8D%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22288%22%20font-size%3D%2226%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20%3E%E6%9E%97%E5%B0%8F%E5%A7%90%3C%2Ftext%3E%3Cline%20x1%3D%2260%22%20y1%3D%22308%22%20x2%3D%22740%22%20y2%3D%22308%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2288%22%20y%3D%22344%22%20font-size%3D%2224%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20%3E%E8%B2%BB%E7%94%A8%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22344%22%20font-size%3D%2226%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20%3E116%E5%B9%B41%E6%9C%88%E4%BB%BD%E7%AE%A1%E7%90%86%E8%B2%BB%3C%2Ftext%3E%3Cline%20x1%3D%2260%22%20y1%3D%22364%22%20x2%3D%22740%22%20y2%3D%22364%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2288%22%20y%3D%22400%22%20font-size%3D%2224%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20%3E%E6%87%89%E7%B9%B3%E9%87%91%E9%A1%8D%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22400%22%20font-size%3D%2226%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20font-weight%3D%22700%22%3E2%2C350%20%E5%85%83%3C%2Ftext%3E%3Cline%20x1%3D%2260%22%20y1%3D%22420%22%20x2%3D%22740%22%20y2%3D%22420%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2288%22%20y%3D%22456%22%20font-size%3D%2224%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20%3E%E7%B9%B3%E6%AC%BE%E6%9C%9F%E9%99%90%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22456%22%20font-size%3D%2226%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20font-weight%3D%22700%22%3E116%2F01%2F25%3C%2Ftext%3E%3Cline%20x1%3D%2260%22%20y1%3D%22476%22%20x2%3D%22740%22%20y2%3D%22476%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2288%22%20y%3D%22512%22%20font-size%3D%2224%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20%3E%E8%B6%85%E5%95%86%E4%BB%A3%E6%94%B6%E6%9C%9F%E9%99%90%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22512%22%20font-size%3D%2226%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20font-weight%3D%22700%22%3E116%2F01%2F31%3C%2Ftext%3E%3Cline%20x1%3D%2240%22%20y1%3D%22604%22%20x2%3D%22760%22%20y2%3D%22604%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%2212%208%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22660%22%20font-size%3D%2224%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20fill%3D%22%230f172a%22%20text-anchor%3D%22middle%22%3E%E8%B6%85%E5%95%86%E4%BB%A3%E6%94%B6%E8%81%AF%3C%2Ftext%3E%3Crect%20x%3D%22100%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22106%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22114%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22122%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22126%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22130%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22138%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22145%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22152%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22159%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22164%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22173%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22182%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22191%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22199%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22206%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22212%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22220%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22224%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22233%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22238%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22243%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22250%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22257%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22262%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22269%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22276%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22283%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22291%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22297%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22303%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22309%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22314%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22321%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22327%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22332%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22339%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22345%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22353%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22361%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22365%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22369%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22377%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22384%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22391%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22398%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22403%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22412%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22421%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22430%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22438%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22445%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22451%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22459%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22463%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22472%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22477%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22482%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22489%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22496%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22501%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22508%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22515%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22522%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22530%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22536%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22542%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22548%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22553%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22560%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22566%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22571%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22578%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22584%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22592%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22600%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22604%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22608%22%20y%3D%22692%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22616%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22623%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22630%22%20y%3D%22692%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22637%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22642%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22651%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22660%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22669%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22677%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22684%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22690%22%20y%3D%22692%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22698%22%20y%3D%22692%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22100%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22106%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22113%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22119%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22125%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22130%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22138%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22143%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22149%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22156%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22163%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22171%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22178%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22182%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22188%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22196%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22205%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22213%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22218%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22224%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22229%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22234%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22241%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22248%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22252%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22257%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22263%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22269%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22276%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22282%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22291%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22299%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22306%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22314%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22321%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22325%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22330%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22337%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22341%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22347%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22353%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22362%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22366%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22374%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22382%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22388%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22393%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22401%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22408%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22414%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22421%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22427%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22436%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22440%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22446%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22455%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22460%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22465%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22473%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22482%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22489%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22496%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22504%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22511%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22518%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22524%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22529%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22535%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22540%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22548%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22557%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22562%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22570%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22574%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22581%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22588%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22596%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22602%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22608%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22615%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22621%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22627%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22632%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22639%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22647%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22654%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22661%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22669%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22673%22%20y%3D%22792%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22680%22%20y%3D%22792%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22689%22%20y%3D%22792%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22695%22%20y%3D%22792%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22100%22%20y%3D%22892%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22109%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22116%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22122%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22130%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22136%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22142%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22148%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22153%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22160%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22166%22%20y%3D%22892%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22170%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22178%22%20y%3D%22892%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22187%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22194%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22200%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22208%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22214%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22220%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22226%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22231%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22238%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22244%22%20y%3D%22892%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22248%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22256%22%20y%3D%22892%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22265%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22272%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22278%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22286%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22292%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22298%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22304%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22309%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22316%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22322%22%20y%3D%22892%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22326%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22334%22%20y%3D%22892%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22343%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22350%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22356%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22364%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22370%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22376%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22382%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22387%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22394%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22400%22%20y%3D%22892%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22404%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22412%22%20y%3D%22892%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22421%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22428%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22434%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22442%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22448%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22454%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22460%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22465%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22472%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22478%22%20y%3D%22892%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22482%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22490%22%20y%3D%22892%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22499%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22506%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22512%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22520%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22526%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22532%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22538%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22543%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22550%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22556%22%20y%3D%22892%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22560%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22568%22%20y%3D%22892%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22577%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22584%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22590%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22598%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22604%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22610%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22616%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22621%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22628%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22634%22%20y%3D%22892%22%20width%3D%222%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22638%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22646%22%20y%3D%22892%22%20width%3D%225%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22655%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22662%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22668%22%20y%3D%22892%22%20width%3D%224%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22676%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22682%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22688%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22694%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%22699%22%20y%3D%22892%22%20width%3D%223%22%20height%3D%2264%22%20fill%3D%22%230f172a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%221040%22%20font-size%3D%2220%22%20font-family%3D%22'PingFang%20TC'%2C'Noto%20Sans%20TC'%2C'Microsoft%20JhengHei'%2Csans-serif%22%20%20text-anchor%3D%22middle%22%20fill%3D%22%23475569%22%3E%E8%AB%8B%E5%9C%A8%E8%B6%85%E5%95%86%E4%BB%A3%E6%94%B6%E6%9C%9F%E9%99%90%E5%89%8D%E5%88%B0%E8%B6%85%E5%95%86%E7%B9%B3%E8%B2%BB%3C%2Ftext%3E%3C%2Fsvg%3E" alt="繳費單第 1 頁" class="block h-auto w-auto max-w-full max-h-[calc(100vh-232px)]" draggable="false" data-testid="stamp-page"></picture></div></div></div></main></div><!--$--><!--/$--><!--$--><!--/$--></div>
+<div class="ddshow-content"><div data-preview-page="bills"><main class="mx-auto grid w-full max-w-[1400px] grid-cols-[minmax(0,1fr)] gap-2 px-4 pb-12 pt-6 max-md:gap-6"><header class="grid gap-1"><div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 max-md:gap-y-6"><h1 class="text-xl font-semibold leading-7 max-md:text-2xl max-md:font-bold max-md:leading-8" data-ddshow-title="">繳費單</h1><div class="flex flex-wrap items-center gap-2 max-md:grid max-md:w-full max-md:grid-cols-[minmax(0,1fr)] max-md:*:w-full max-md:rounded-[12px] max-md:border max-md:border-[var(--border)] max-md:bg-[var(--card)] max-md:p-4"><select aria-label="月份" class="h-11 rounded-lg border border-[var(--border)] bg-white px-3 text-sm leading-5 text-slate-900 disabled:opacity-50" data-testid="bills-period" tabindex="-1"><option value="2027-01" selected="">116 年 1 月</option><option value="2026-12">115 年 12 月</option><option value="2026-11">115 年 11 月</option><option value="2026-10">115 年 10 月</option><option value="2026-09">115 年 9 月</option><option value="2026-08">115 年 8 月</option><option value="2026-07">115 年 7 月</option><option value="2026-06">115 年 6 月</option><option value="2026-05">115 年 5 月</option><option value="2026-04">115 年 4 月</option><option value="2026-03">115 年 3 月</option><option value="2026-02">115 年 2 月</option><option value="2026-01">115 年 1 月</option><option value="2025-12">114 年 12 月</option></select><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] text-sm min-h-11 px-4" data-testid="bills-fetch" tabindex="-1">從合庫拿繳費單</button><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] text-sm min-h-11 px-4" data-testid="bills-find" tabindex="-1">找 LINE 住戶</button><button type="button" disabled="" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 bg-[var(--primary)] text-white hover:bg-[var(--primary-hover)] text-sm min-h-11 px-4" data-testid="bills-send" tabindex="-1">傳送勾選的 0 張</button></div></div></header><textarea aria-label="要附的話" maxlength="500" rows="2" class="w-full max-w-[640px] resize-y rounded-lg border border-[var(--border)] bg-white px-3 py-2 text-sm leading-5 text-slate-900 disabled:opacity-60" data-testid="bills-text" readonly="" tabindex="-1" style="overflow: hidden !important; resize: none !important;">您好，這個檔案是116年1月的繳費單，謝謝。</textarea><div class="grid"><div class="md:contents max-md:rounded-[12px] max-md:border max-md:border-[var(--border)] max-md:bg-[var(--card)] max-md:overflow-hidden" data-testid="bills-table-scroll"><table class="w-full max-w-[1120px] table-fixed border-collapse text-sm leading-5 max-md:block max-md:max-w-none"><colgroup class="max-md:hidden"><col class="w-12"><col class="w-12"><col class="w-24"><col class="w-36"><col><col class="w-24"><col class="w-28"><col class="w-72"></colgroup><thead class="sticky top-0 z-10 bg-[var(--background)] max-md:hidden"><tr><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none h-9 text-left font-semibold text-[var(--muted)]"></th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none h-9 text-left font-semibold text-[var(--muted)]">序號</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none h-9 text-left font-semibold text-[var(--muted)]">戶號</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none h-9 text-left font-semibold text-[var(--muted)]">發送類別</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none h-9 text-left font-semibold text-[var(--muted)]">要傳給誰</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none h-9 text-left font-semibold text-[var(--muted)]">傳過繳費單</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none h-9 text-left font-semibold text-[var(--muted)]">最後講話</th><th scope="col" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none h-9 text-left font-semibold text-[var(--muted)]">狀態</th></tr></thead><tbody class="max-md:block"><tr data-testid="bills-row" data-customer="D0016" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 016 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">21</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 016</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0022" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 022 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">27</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 022</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0024" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 024 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">29</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 024</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0027" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 027 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">32</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 027</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0036" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 036 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">43</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 036</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0044" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 044 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">52</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 044</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0061" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 061 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">69</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 061</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0091" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 091 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">103</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 091</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line 官方</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0096" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 096 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">108</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 096</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0099" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 099 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">111</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 099</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0103" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 103 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">115</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 103</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line 傳給戶 091</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0114" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 114 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">126</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 114</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0124" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 124 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">136</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 124</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0132" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 132 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">145</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 132</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0136" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 136 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">151</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 136</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0154" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 154 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">169</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 154</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0172" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 172 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">188</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 172</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0178" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 178 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">194</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 178</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0191" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 191 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">208</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 191</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0209" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 209 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">228</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 209</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0234" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 234 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">256</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 234</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0234" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 234 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">257</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 234</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr><tr data-testid="bills-row" data-customer="D0236" class="  max-md:relative max-md:flex max-md:flex-wrap max-md:items-baseline max-md:gap-x-3 max-md:gap-y-1 max-md:border-t max-md:border-[var(--border)] max-md:py-3 max-md:pl-12 max-md:pr-4 max-md:first:border-t-0"><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:absolute max-md:left-1 max-md:top-0"><label class="flex h-11 w-11 cursor-pointer items-center justify-center"><input type="checkbox" disabled="" aria-label="傳 戶 236 的繳費單" class="size-5" data-testid="bills-check" readonly="" tabindex="-1"></label></td><td data-label="序號" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-1 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">259</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-4 max-md:text-base max-md:font-semibold max-md:leading-6 max-md:basis-full max-md:empty:hidden">戶 236</td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-2 max-md:text-[var(--muted)] max-md:text-sm max-md:empty:hidden">06Line</td><td data-label="要傳給誰" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:anywhere] max-md:order-5 max-md:text-base max-md:leading-6 max-md:basis-full max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="傳過繳費單" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-6 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td data-label="最後講話" class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none max-md:order-7 max-md:text-sm max-md:empty:hidden max-md:before:mr-1 max-md:before:text-sm max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"></td><td class="px-2 py-0 align-middle shadow-[inset_0_-1px_0_var(--border)] max-md:block max-md:p-0 max-md:shadow-none [overflow-wrap:break-word] max-md:order-3 max-md:ml-auto max-md:text-right max-md:text-sm max-md:empty:hidden " data-testid="bills-status"></td></tr></tbody></table></div></div></main></div><!--$--><!--/$--><!--$--><!--/$--></div>
 <nav class="ddshow-bar ddshow-bottom" aria-label="上一頁、下一頁"><a class="ddshow-btn ddshow-prev" href="bank.html">← 上一頁</a><a class="ddshow-btn ddshow-next" href="receipt.html"><span class="ddshow-next-long">下一頁：開收據 →</span><span class="ddshow-next-short">下一頁 →</span></a></nav>
 <div id="ddshow-toast" class="ddshow-toast" role="status" aria-live="polite"></div>
 <script id="ddshow-tap">(function(){

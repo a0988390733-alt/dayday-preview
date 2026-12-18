@@ -793,6 +793,13 @@
     display: none !important;
   }
 
+  @media (max-width: 767.98px) {
+    [data-finance-layer="page"] h3 {
+      font-size: 1.125rem;
+      line-height: 1.5rem;
+    }
+  }
+
   :where(button, a[href], summary, [role="button"], [role="tab"], [role="menuitem"], input[type="submit"], input[type="button"], input[type="reset"], label:has(input[type="checkbox"], input[type="radio"])) {
     -webkit-tap-highlight-color: transparent;
     touch-action: manipulation;
@@ -3492,10 +3499,6 @@
 
   .max-w-\[min\(480px\,calc\(100vw-48px\)\)\] {
     max-width: min(480px, 100vw - 48px);
-  }
-
-  .max-w-\[min\(960px\,100\%\)\] {
-    max-width: min(960px, 100%);
   }
 
   .max-w-full {
@@ -10721,6 +10724,10 @@
     padding-right: calc(var(--spacing) * 0);
   }
 
+  .last\:pb-0:last-child {
+    padding-bottom: calc(var(--spacing) * 0);
+  }
+
   .odd\:bg-white:nth-child(odd) {
     background-color: var(--color-white);
   }
@@ -12680,14 +12687,170 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:absolute {
+      position: absolute;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:relative {
+      position: relative;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:top-0 {
+      top: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:left-1 {
+      left: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-1 {
+      order: 1;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-2 {
+      order: 2;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-3 {
+      order: 3;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-4 {
+      order: 4;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-5 {
+      order: 5;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-6 {
+      order: 6;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-7 {
+      order: 7;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:col-span-2 {
+      grid-column: span 2 / span 2;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mx-4 {
+      margin-inline: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:my-6 {
+      margin-block: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-0 {
+      margin-top: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-1 {
+      margin-top: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-2 {
+      margin-top: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:mt-3\.5 {
       margin-top: calc(var(--spacing) * 3.5);
     }
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:mt-4 {
+      margin-top: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-6 {
+      margin-top: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mb-0\! {
+      margin-bottom: calc(var(--spacing) * 0) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:mb-3\.5 {
       margin-bottom: calc(var(--spacing) * 3.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mb-4 {
+      margin-bottom: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:ml-\[calc\(50\%-50vw\)\] {
+      margin-left: calc(50% - 50vw);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:ml-auto {
+      margin-left: auto;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:block {
+      display: block;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:contents {
+      display: contents;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex {
+      display: flex;
     }
   }
 
@@ -12704,20 +12867,44 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:max-h-\[92px\] {
+      max-height: 92px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:min-h-0 {
+      min-height: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:min-h-11 {
       min-height: calc(var(--spacing) * 11);
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:w-\[920px\] {
-      width: 920px;
+    .max-md\:min-h-\[168px\] {
+      min-height: 168px;
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:w-\[1040px\] {
-      width: 1040px;
+    .max-md\:w-10 {
+      width: calc(var(--spacing) * 10);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:w-\[72px\] {
+      width: 72px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:w-\[76px\] {
+      width: 76px;
     }
   }
 
@@ -12728,8 +12915,8 @@
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:w-max {
-      width: max-content;
+    .max-md\:w-screen {
+      width: 100vw;
     }
   }
 
@@ -12746,8 +12933,20 @@
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:min-w-full {
-      min-width: 100%;
+    .max-md\:shrink-0 {
+      flex-shrink: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:basis-full {
+      flex-basis: 100%;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:grid-flow-row-dense {
+      grid-auto-flow: row dense;
     }
   }
 
@@ -12764,8 +12963,92 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:grid-cols-2\! {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:grid-cols-\[minmax\(0\,1fr\)\] {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex-col {
+      flex-direction: column;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex-col\! {
+      flex-direction: column !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex-wrap {
+      flex-wrap: wrap;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-baseline {
+      align-items: baseline;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-center {
+      align-items: center;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-start {
+      align-items: flex-start;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-stretch {
+      align-items: stretch;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-stretch\! {
+      align-items: stretch !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:justify-between {
+      justify-content: space-between;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:gap-0 {
       gap: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-0\.5 {
+      gap: calc(var(--spacing) * .5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-1 {
+      gap: calc(var(--spacing) * 1);
     }
   }
 
@@ -12776,20 +13059,144 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:gap-3 {
+      gap: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-4 {
+      gap: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-4\! {
+      gap: calc(var(--spacing) * 4) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-6 {
+      gap: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-8 {
+      gap: calc(var(--spacing) * 8);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where(.max-md\:space-y-2 > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where(.max-md\:space-y-6 > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-x-3 {
+      column-gap: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-y-1 {
+      row-gap: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-y-4 {
+      row-gap: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-y-6 {
+      row-gap: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where(.max-md\:divide-\[var\(--border\)\] > :not(:last-child)) {
+      border-color: var(--border);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:overflow-hidden {
       overflow: hidden;
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:overflow-x-auto {
-      overflow-x: auto;
+    .max-md\:overflow-visible {
+      overflow: visible;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:overflow-y-auto {
+      overflow-y: auto;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-\[12px\] {
+      border-radius: 12px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-\[12px\]\! {
+      border-radius: 12px !important;
     }
   }
 
   @media not (min-width: 48rem) {
     .max-md\:rounded-\[14px\] {
       border-radius: 14px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-lg {
+      border-radius: var(--radius-lg);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-none {
+      border-radius: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-none\! {
+      border-radius: 0 !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-xl {
+      border-radius: var(--radius-xl);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-xl\! {
+      border-radius: var(--radius-xl) !important;
     }
   }
 
@@ -12801,9 +13208,37 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:border-0 {
+      border-style: var(--tw-border-style);
+      border-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-0\! {
+      border-style: var(--tw-border-style) !important;
+      border-width: 0 !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-x-0 {
+      border-inline-style: var(--tw-border-style);
+      border-inline-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:border-t {
       border-top-style: var(--tw-border-style);
       border-top-width: 1px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-b-0 {
+      border-bottom-style: var(--tw-border-style);
+      border-bottom-width: 0;
     }
   }
 
@@ -12814,8 +13249,56 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:border-\[var\(--border\)\]\! {
+      border-color: var(--border) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:border-slate-100 {
       border-color: var(--color-slate-100);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-slate-300 {
+      border-color: var(--color-slate-300);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-transparent {
+      border-color: #0000;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-\[var\(--background\)\] {
+      background-color: var(--background);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-\[var\(--card\)\] {
+      background-color: var(--card);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-\[var\(--card\)\]\! {
+      background-color: var(--card) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-transparent {
+      background-color: #0000;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-transparent\! {
+      background-color: #0000 !important;
     }
   }
 
@@ -12826,8 +13309,50 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:p-0 {
+      padding: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:p-0\! {
+      padding: calc(var(--spacing) * 0) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:p-3\.5 {
       padding: calc(var(--spacing) * 3.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:p-4 {
+      padding: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:p-4\! {
+      padding: calc(var(--spacing) * 4) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:px-1\.5 {
+      padding-inline: calc(var(--spacing) * 1.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:px-2 {
+      padding-inline: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:px-3 {
+      padding-inline: calc(var(--spacing) * 3);
     }
   }
 
@@ -12838,8 +13363,44 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:px-4 {
+      padding-inline: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-1 {
+      padding-block: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-2 {
+      padding-block: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-3 {
+      padding-block: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:py-3\.5 {
       padding-block: calc(var(--spacing) * 3.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-4 {
+      padding-block: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-\[9px\] {
+      padding-block: 9px;
     }
   }
 
@@ -12850,8 +13411,83 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:pt-2 {
+      padding-top: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pt-4 {
+      padding-top: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pt-6 {
+      padding-top: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pr-4 {
+      padding-right: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pb-0 {
+      padding-bottom: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pb-3 {
+      padding-bottom: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pb-4 {
+      padding-bottom: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pl-0 {
+      padding-left: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pl-12 {
+      padding-left: calc(var(--spacing) * 12);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:text-right {
       text-align: right;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-2xl {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-base {
+      font-size: var(--text-base);
+      line-height: var(--tw-leading, var(--text-base--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-lg {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
     }
   }
 
@@ -12863,20 +13499,183 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:text-sm\! {
+      font-size: var(--text-sm) !important;
+      line-height: var(--tw-leading, var(--text-sm--line-height)) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-xs\! {
+      font-size: var(--text-xs) !important;
+      line-height: var(--tw-leading, var(--text-xs--line-height)) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:text-\[15px\] {
       font-size: 15px;
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:\[background\:linear-gradient\(to_left\,\#fff_40\%\,transparent\)_right_center\/32px_100\%_no-repeat_local\,radial-gradient\(farthest-side_at_100\%_50\%\,rgb\(0_0_0\/0\.18\)\,transparent\)_right_center\/12px_100\%_no-repeat_scroll\,\#fff\] {
-      background: linear-gradient(to left, #fff 40%, #0000) 100% / 32px 100% no-repeat local, radial-gradient(farthest-side at 100%, #0000002e, #0000) 100% / 12px 100% no-repeat, #fff;
+    .max-md\:leading-5 {
+      --tw-leading: calc(var(--spacing) * 5);
+      line-height: calc(var(--spacing) * 5);
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:\[background\:linear-gradient\(to_left\,var\(--background\)_40\%\,transparent\)_right_center\/32px_100\%_no-repeat_local\,radial-gradient\(farthest-side_at_100\%_50\%\,rgb\(0_0_0\/0\.18\)\,transparent\)_right_center\/12px_100\%_no-repeat_scroll\] {
-      background: linear-gradient(to left,var(--background) 40%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,#0000002e,transparent) right center/12px 100% no-repeat scroll;
+    .max-md\:leading-6 {
+      --tw-leading: calc(var(--spacing) * 6);
+      line-height: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:leading-7 {
+      --tw-leading: calc(var(--spacing) * 7);
+      line-height: calc(var(--spacing) * 7);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:leading-8 {
+      --tw-leading: calc(var(--spacing) * 8);
+      line-height: calc(var(--spacing) * 8);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:font-bold {
+      --tw-font-weight: var(--font-weight-bold);
+      font-weight: var(--font-weight-bold);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:font-semibold {
+      --tw-font-weight: var(--font-weight-semibold);
+      font-weight: var(--font-weight-semibold);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:wrap-normal {
+      overflow-wrap: normal;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:whitespace-normal {
+      white-space: normal;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:whitespace-nowrap {
+      white-space: nowrap;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-\[\#5f6673\] {
+      color: #5f6673;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-\[var\(--foreground\)\] {
+      color: var(--foreground);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-\[var\(--muted\)\] {
+      color: var(--muted);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-emerald-800 {
+      color: var(--color-emerald-800);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-slate-950 {
+      color: var(--color-slate-950);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:tabular-nums {
+      --tw-numeric-spacing: tabular-nums;
+      font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:shadow-none {
+      --tw-shadow: 0 0 #0000;
+      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :is(.max-md\:\*\:w-full > *) {
+      width: 100%;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:mr-1:before {
+      content: var(--tw-content);
+      margin-right: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:shrink-0:before {
+      content: var(--tw-content);
+      flex-shrink: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:text-left:before {
+      content: var(--tw-content);
+      text-align: left;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:text-sm:before {
+      content: var(--tw-content);
+      font-size: var(--text-sm);
+      line-height: var(--tw-leading, var(--text-sm--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:font-normal:before {
+      content: var(--tw-content);
+      --tw-font-weight: var(--font-weight-normal);
+      font-weight: var(--font-weight-normal);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:text-\[var\(--muted\)\]:before {
+      content: var(--tw-content);
+      color: var(--muted);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:content-\[attr\(data-label\)\]:before {
+      --tw-content: attr(data-label);
+      content: var(--tw-content);
     }
   }
 
@@ -12884,6 +13683,50 @@
     .max-md\:first\:border-t-0:first-child {
       border-top-style: var(--tw-border-style);
       border-top-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:last\:border-b-0:last-child {
+      border-bottom-style: var(--tw-border-style);
+      border-bottom-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:empty\:hidden:empty {
+      display: none;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:disabled\:invisible:disabled {
+      visibility: hidden;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:rounded-lg {
+      border-radius: var(--radius-lg);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:border-transparent {
+      border-color: #0000;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:bg-\[var\(--background\)\] {
+      background-color: var(--background);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:shadow-none {
+      --tw-shadow: 0 0 #0000;
+      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
     }
   }
 
@@ -14959,6 +15802,38 @@
     width: calc(var(--spacing) * 5);
   }
 
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:block strong {
+      display: block;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:text-lg strong {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:leading-6 strong {
+      --tw-leading: calc(var(--spacing) * 6);
+      line-height: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:wrap-normal strong {
+      overflow-wrap: normal;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:whitespace-nowrap strong {
+      white-space: nowrap;
+    }
+  }
+
   .\[\&_svg\]\:h-6 svg {
     height: calc(var(--spacing) * 6);
   }
@@ -14983,6 +15858,12 @@
     width: 18px !important;
   }
 
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_textarea\]\:basis-full textarea {
+      flex-basis: 100%;
+    }
+  }
+
   .\[\&\:\:-webkit-details-marker\]\:hidden::-webkit-details-marker {
     display: none;
   }
@@ -14995,12 +15876,80 @@
     flex-wrap: wrap;
   }
 
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:rounded-lg > * {
+      border-radius: var(--radius-lg);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:rounded-xl\! > * {
+      border-radius: var(--radius-xl) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:bg-\[var\(--background\)\]\! > * {
+      background-color: var(--background) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:p-4\! > * {
+      padding: calc(var(--spacing) * 4) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:px-2 > * {
+      padding-inline: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:px-3 > * {
+      padding-inline: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:py-2 > * {
+      padding-block: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\:last-child\]\:col-span-2 > :last-child {
+      grid-column: span 2 / span 2;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\:last-child\:nth-child\(odd\)\]\:col-span-2 > :last-child:nth-child(odd) {
+      grid-column: span 2 / span 2;
+    }
+  }
+
   .\[\&\>button\]\:w-full > button {
     width: 100%;
   }
 
   .\[\&\>div\>button\]\:w-full > div > button {
     width: 100%;
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>h1\]\:text-lg > h1 {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>h1\]\:leading-6 > h1 {
+      --tw-leading: calc(var(--spacing) * 6);
+      line-height: calc(var(--spacing) * 6);
+    }
   }
 
   button:disabled:where(:not([aria-busy="true"])), input:where([type="submit"], [type="button"], [type="reset"]):disabled:where(:not([aria-busy="true"])), [aria-disabled="true"]:where(:not([aria-busy="true"])) {
@@ -15116,6 +16065,31 @@ body {
 
   body {
     overflow-wrap: anywhere;
+  }
+
+  [data-finance-layer="page"] {
+    --muted: #5f6673;
+    --text-xs: .875rem;
+    --text-xs--line-height: 1.25rem;
+    --text-sm: 1rem;
+    --text-sm--line-height: 1.5rem;
+    --text-xl: 1.125rem;
+    --text-xl--line-height: 1.5rem;
+    --text-4xl: 1.5rem;
+    --text-4xl--line-height: 2rem;
+  }
+
+  [data-finance-layer="page"] :is(.text-\[8px\], .text-\[9px\], .text-\[10px\], .text-\[11px\]) {
+    font-size: .75rem;
+    line-height: 1rem;
+  }
+
+  [data-finance-layer="page"] .text-slate-400 {
+    color: var(--color-slate-500);
+  }
+
+  [data-finance-layer="page"] .text-slate-500 {
+    color: var(--color-slate-600);
   }
 }
 
@@ -16294,9 +17268,9 @@ html[data-cc-style="craft"] .cc-page-canvas {
 <style>
 html,body{background:var(--background,#f5f5f7)}
 .ddshow-content{padding-top:48px;padding-bottom:calc(56px + env(safe-area-inset-bottom, 0px))}
-.ddshow-content>main,.ddshow-content>[data-preview-page]>main{padding-left:16px!important;padding-right:16px!important}
 .ddshow-content .min-h-screen{min-height:0!important}
-.ddshow-content .truncate{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere}
+.ddshow-content>main{padding-top:24px!important;padding-bottom:24px!important}
+.ddshow-content [role=dialog][data-finance-page]>header:first-child{padding-top:0!important}
 .ddshow-content :is(a,button,input,select,textarea,label,summary,option,[role=button],[role=link],[role=tab],[role=checkbox],[role=radio],[role=switch],[role=menuitem],[role=option],[tabindex],[contenteditable]){pointer-events:none!important;cursor:default!important}
 .ddshow-content [data-ddshow-scroll]{pointer-events:auto!important}
 </style>
@@ -16320,9 +17294,7 @@ html,body{background:var(--background,#f5f5f7)}
 </head>
 <body class="antialiased">
 <nav class="ddshow-bar ddshow-top" aria-label="頁面切換"><a class="ddshow-btn" href="index.html">← 目錄</a><span class="ddshow-center"><span class="ddshow-name">社區財務諮詢</span><span class="ddshow-count">7 / 21</span></span></nav>
-<div class="ddshow-content"><div data-preview-page="consult"><main class="mx-auto grid w-full max-w-[1400px] grid-cols-[minmax(0,1fr)] gap-4 px-4 pb-12 pt-6"><header class="grid gap-1"><h1 class="text-xl font-semibold leading-7" data-ddshow-title="">社區財務諮詢</h1></header><section aria-label="問問題" class="grid grid-cols-[minmax(0,1fr)] gap-3 rounded-2xl border border-slate-200 bg-white p-4"><h2 class="text-lg font-semibold leading-7">直接問</h2><div class="grid grid-cols-[minmax(0,1fr)] gap-2"><form class="flex gap-2"><input type="text" placeholder="打一句想問的，按 Enter。例：A棟 12 樓之 1 欠幾個月？" aria-label="想問的問題" class="min-h-12 min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-4 text-lg outline-none focus:border-[var(--primary)] focus:ring-2 focus:ring-blue-100" value="" readonly="" tabindex="-1"><button type="submit" disabled="" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 bg-[var(--primary)] text-white hover:bg-[var(--primary-hover)] px-5 py-2.5 text-base" tabindex="-1">問</button></form><div class="flex flex-wrap items-center gap-2"><span class="text-sm text-[var(--muted)]">常問：</span><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] px-2.5 py-1 text-xs max-md:min-h-11 max-md:text-sm" tabindex="-1">欠超過三個月的有哪幾戶？</button><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] px-2.5 py-1 text-xs max-md:min-h-11 max-md:text-sm" tabindex="-1">預繳的戶誰錢不夠了？</button><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] px-2.5 py-1 text-xs max-md:min-h-11 max-md:text-sm" tabindex="-1">自動扣款哪幾戶有問題？</button><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] px-2.5 py-1 text-xs max-md:min-h-11 max-md:text-sm" tabindex="-1">最新一個月收入、支出、結餘各多少？</button><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] px-2.5 py-1 text-xs max-md:min-h-11 max-md:text-sm" tabindex="-1">請通知欠繳三個月以上的住戶</button></div></div><div aria-label="AI 額度" class="grid max-w-[900px] gap-1 text-sm"><div class="flex flex-wrap items-baseline gap-x-3 gap-y-1"><span class="font-medium">本月<!-- --> AI 額度</span><span class="tabular-nums text-[var(--muted)]">用了 <!-- -->125 萬<!-- -->／<!-- -->500 萬<!-- --> 詞元（<!-- -->25%<!-- -->），還剩 <!-- -->375 萬</span></div><div class="h-2 w-full overflow-hidden rounded-full bg-slate-100" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25"><div class="h-full rounded-full bg-emerald-500" style="width:25%"></div></div><p class="text-xs leading-5 text-[var(--muted)] max-md:text-sm">每問一題都會用到 AI、扣這個社區的額度（詞元＝AI 讀和寫的字數）。</p></div></section><section aria-label="回答" class="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-4" data-testid="consult-preview-answer"><h1 class="text-2xl font-semibold leading-9">預繳的戶誰錢不夠了？</h1><p class="text-sm text-[var(--muted)]">今天 10:32 問的｜當時資料：財報到 115/11/30、管理費總表 116 年 1 月</p><div class="grid gap-5"><div class="grid max-w-[900px] gap-3 rounded-2xl border border-slate-200 bg-white p-5"><section class="grid gap-1"><p class="text-xl font-medium leading-8">預繳不夠扣的有 4 戶，合計還差 10,740 元：A棟 3 樓之 1、A棟 6 樓之 1、B棟 2 樓之 2、B棟 5 樓之 1。</p><p class="text-xl font-medium leading-8">另外 2 戶扣完 12 月就用完了，116 年 1 月要補錢或照單繳。</p><p class="text-xs leading-5 text-[var(--muted)] max-md:text-sm">出處：115 年 11 月財報的預繳明細、116 年 1 月管理費總表</p></section></div><section class="grid gap-2"><h2 class="flex flex-wrap items-baseline gap-x-3 text-lg font-semibold leading-7">預繳<span class="text-base font-normal text-[var(--muted)]">6 戶，115/11/30 預繳合計 13,380 元；4 戶不夠扣，合計還差 10,740 元</span></h2><div class="overflow-x-auto rounded-xl border border-slate-200 bg-white max-md:[background:linear-gradient(to_left,#fff_40%,transparent)_right_center/32px_100%_no-repeat_local,radial-gradient(farthest-side_at_100%_50%,rgb(0_0_0/0.18),transparent)_right_center/12px_100%_no-repeat_scroll,#fff]" data-ddshow-scroll=""><table class="w-full border-collapse max-md:w-max max-md:min-w-full text-base leading-6"><thead class="border-b border-slate-200 bg-slate-50 text-left text-[13px] leading-5 text-slate-500 max-md:text-sm"><tr><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold ">戶號</th><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold ">平常怎麼繳</th><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold text-right">月底預繳</th><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold text-right">每月要繳</th><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold text-right">現在剩下</th><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold ">狀態</th></tr></thead><tbody class="divide-y divide-slate-100"><tr class="align-top hover:bg-slate-50/70"><td class="px-4 py-3  "><span class="grid"><span class="whitespace-nowrap font-medium">A棟 3 樓之 1</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0003</span></span></td><td class="px-4 py-3  "><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">匯款</span></td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">1,200</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">2,350</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">0</td><td class="px-4 py-3  font-semibold text-rose-700"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 1,150 元
-1 月還差 2,350 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 1,200 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70"><td class="px-4 py-3  "><span class="grid"><span class="whitespace-nowrap font-medium">A棟 6 樓之 1</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0007</span></span></td><td class="px-4 py-3  "><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">超商</span></td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">0</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">2,680</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">0</td><td class="px-4 py-3  font-semibold text-rose-700"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 2,680 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">沒有預繳可以扣</span></span></td></tr><tr class="align-top hover:bg-slate-50/70"><td class="px-4 py-3  "><span class="grid"><span class="whitespace-nowrap font-medium">B棟 2 樓之 2</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0009</span></span></td><td class="px-4 py-3  "><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">匯款</span></td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">2,000</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">2,350</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">0</td><td class="px-4 py-3  font-semibold text-rose-700"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 350 元
-1 月還差 2,350 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 2,000 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70"><td class="px-4 py-3  "><span class="grid"><span class="whitespace-nowrap font-medium">B棟 5 樓之 1</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0012</span></span></td><td class="px-4 py-3  "><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">匯款</span></td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">3,500</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">2,680</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">0</td><td class="px-4 py-3  font-semibold text-rose-700"><span class="grid gap-0.5"><span class="whitespace-pre-line">1 月還差 1,860 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 3,500 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70"><td class="px-4 py-3  "><span class="grid"><span class="whitespace-nowrap font-medium">A棟 5 樓之 2</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0006</span></span></td><td class="px-4 py-3  "><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">匯款</span></td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">4,000</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">2,350</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">1,650</td><td class="px-4 py-3  "><span class="grid gap-0.5"><span class="whitespace-pre-line">扣完 12 月剩 1,650 元，116 年 1 月不夠扣</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">要補 700 元</span></span></td></tr><tr class="align-top hover:bg-slate-50/70"><td class="px-4 py-3  "><span class="grid"><span class="whitespace-nowrap font-medium">B棟 3 樓之 1</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0010</span></span></td><td class="px-4 py-3  "><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">超商</span></td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">2,680</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">2,680</td><td class="px-4 py-3 whitespace-nowrap text-right tabular-nums ">0</td><td class="px-4 py-3  ">扣完 12 月剛好用完，116 年 1 月起要照單繳</td></tr></tbody></table></div><p class="text-xs leading-5 text-[var(--muted)] max-md:text-sm">出處：115 年 11 月財報的預繳明細、116 年 1 月管理費總表</p></section><div class="grid max-w-[900px] gap-3 "><section class="grid gap-1"><p class="text-base leading-7">建議先提醒不夠扣的 4 戶補繳；剩下 2 戶 1 月初再看一次。</p></section></div></div></section></main></div><!--$--><!--/$--><!--$--><!--/$--></div>
+<div class="ddshow-content"><div data-preview-page="consult"><main class="mx-auto grid w-full max-w-[1400px] grid-cols-[minmax(0,1fr)] gap-4 px-4 pb-12 pt-6 max-md:gap-6"><header class="grid gap-1"><h1 class="text-xl font-semibold leading-7 max-md:text-2xl max-md:font-bold max-md:leading-8" data-ddshow-title="">社區財務諮詢</h1></header><section aria-label="問問題" class="grid grid-cols-[minmax(0,1fr)] gap-3 rounded-2xl border border-slate-200 bg-white p-4 max-md:rounded-[12px]! max-md:border-[var(--border)]"><h2 class="text-lg font-semibold leading-7 max-md:leading-6">直接問</h2><div class="grid grid-cols-[minmax(0,1fr)] gap-2"><form class="flex gap-2"><input type="text" placeholder="打一句想問的，按 Enter。例：戶 199 欠幾個月？" aria-label="想問的問題" class="min-h-12 min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-4 text-lg outline-none focus:border-[var(--primary)] focus:ring-2 focus:ring-blue-100 max-md:text-base" value="" readonly="" tabindex="-1"><button type="submit" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 bg-[var(--primary)] text-white hover:bg-[var(--primary-hover)] px-5 py-2.5 text-base" tabindex="-1">問</button></form><div class="flex flex-wrap items-center gap-2"><span class="text-sm text-[var(--muted)]">常問：</span><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] px-2.5 py-1 text-xs max-md:min-h-11 max-md:text-sm" tabindex="-1">欠超過三個月的有哪幾戶？</button><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] px-2.5 py-1 text-xs max-md:min-h-11 max-md:text-sm" tabindex="-1">預繳的戶誰錢不夠了？</button><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] px-2.5 py-1 text-xs max-md:min-h-11 max-md:text-sm" tabindex="-1">自動扣款哪幾戶有問題？</button><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] px-2.5 py-1 text-xs max-md:min-h-11 max-md:text-sm" tabindex="-1">最新一個月收入、支出、結餘各多少？</button><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:bg-[var(--background)] px-2.5 py-1 text-xs max-md:min-h-11 max-md:text-sm" tabindex="-1">請通知欠繳三個月以上的住戶</button></div></div></section><section aria-label="回答" class="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-4" data-testid="consult-preview-answer"><div class="grid gap-1 md:contents max-md:[&amp;&gt;h1]:text-lg max-md:[&amp;&gt;h1]:leading-6" data-testid="consult-preview-question"><h1 class="text-2xl font-semibold leading-9">預繳不夠扣的有哪幾戶？</h1><p class="text-sm text-[var(--muted)] max-md:text-[#5f6673]">今天 13:44 問的｜當時資料：財報到 2026/11/30、管理費總表 115 年 12 月、合庫繳款到 2026/12/17</p></div><div class="grid gap-5 max-md:gap-6"><div class="grid max-w-[900px] gap-3 rounded-2xl border border-slate-200 bg-white p-5 max-md:rounded-[12px]! max-md:border-[var(--border)] max-md:p-4"><section class="grid gap-1"><p class="text-xl font-medium leading-8 max-md:text-lg max-md:leading-7">預繳不夠扣的有 9 戶，合計還差 10,583 元：戶 122、戶 228、戶 054、戶 231、戶 020、戶 076、戶 194、戶 232、戶 142。</p><p class="text-xl font-medium leading-8 max-md:text-lg max-md:leading-7">另外 5 戶下個月起就不夠扣，要補錢或照單繳。</p><p class="text-xs leading-5 text-[var(--muted)] max-md:text-sm">出處：11 月財報・預繳餘額</p></section></div><section class="grid gap-2 max-md:rounded-[12px] max-md:border max-md:border-[var(--border)] max-md:bg-[var(--card)] max-md:overflow-hidden max-md:gap-3" data-testid="answer-table"><h2 class="flex flex-wrap items-baseline gap-x-3 text-lg font-semibold leading-7 max-md:gap-y-1 max-md:px-4 max-md:pt-4 max-md:leading-6">預繳<span class="text-base font-normal text-[var(--muted)] max-md:basis-full max-md:text-sm max-md:leading-5">14 戶，2026/11/30 預繳合計 18,235 元；9 戶不夠扣，合計還差 10,583 元</span></h2><div class="overflow-x-auto rounded-xl border border-slate-200 bg-white max-md:rounded-none! max-md:border-x-0 max-md:border-b-0 max-md:border-[var(--border)]" data-testid="consult-table" data-ddshow-scroll=""><table class="w-full border-collapse max-md:block text-base leading-6"><thead class="border-b border-slate-200 bg-slate-50 text-left text-[13px] leading-5 text-slate-500 max-md:hidden"><tr><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold ">戶號</th><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold ">平常怎麼繳</th><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold text-right">月底預繳</th><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold text-right">每月要繳</th><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold text-right">現在剩下</th><th scope="col" class="whitespace-nowrap px-4 py-3 font-semibold ">狀態</th></tr></thead><tbody class="divide-y divide-slate-100 max-md:block max-md:divide-[var(--border)]"><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 122</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0122</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">預付</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">724</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">2,350</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3  font-semibold text-rose-700 max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 1,626 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 724 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 228</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0228</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">預付</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">2,130</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">2,131</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3  font-semibold text-rose-700 max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 1 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 2,130 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 054</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0054</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">預付</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">660</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">2,145</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3  font-semibold text-rose-700 max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 1,485 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 660 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 231</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0231</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">預付</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">580</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,888</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3  font-semibold text-rose-700 max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 1,308 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 580 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 020</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0020</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">預付</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">616</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,999</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3  font-semibold text-rose-700 max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 1,383 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 616 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 076</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0076</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">一般</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">601</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,951</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3  font-semibold text-rose-700 max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 1,350 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 601 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 194</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0194</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">一般</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,651</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">2,146</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3  font-semibold text-rose-700 max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 495 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 1,651 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 232</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0232</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">一般</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,147</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">2,131</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3  font-semibold text-rose-700 max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 984 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 1,147 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 142</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0142</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">一般</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">6</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,957</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3  font-semibold text-rose-700 max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="grid gap-0.5"><span class="whitespace-pre-line">12 月還差 1,951 元</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">預繳 6 元已經扣完</span></span></td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 091</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0091</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">一般</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">2,162</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">2,162</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3   max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">扣完 12 月剛好用完，116 年 1 月起要照單繳</td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 151</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0151</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">一般</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">2,161</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">2,161</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3   max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">扣完 12 月剛好用完，116 年 1 月起要照單繳</td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 003</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0003</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">一般</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,960</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,957</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">3</td><td data-label="狀態" class="px-4 py-3   max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="grid gap-0.5"><span class="whitespace-pre-line">扣完 12 月剩 3 元，116 年 1 月不夠扣</span><span class="whitespace-pre-line text-sm font-normal leading-5 text-[var(--muted)]">要補 1,954 元</span></span></td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 170</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0170</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">一般</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,984</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,984</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3   max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">扣完 12 月剛好用完，116 年 1 月起要照單繳</td></tr><tr class="align-top hover:bg-slate-50/70 max-md:grid max-md:grid-cols-[minmax(0,1fr)] max-md:gap-y-1 max-md:px-4 max-md:py-3"><td class="px-4 py-3   max-md:p-0 "><span class="grid"><span class="whitespace-nowrap font-medium">戶 110</span><span class="text-xs text-[var(--muted)] max-md:text-sm">D0110</span></span></td><td data-label="平常怎麼繳" class="px-4 py-3   max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]"><span class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-sm font-medium bg-slate-100 text-slate-700">一般</span></td><td data-label="月底預繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,853</td><td data-label="每月要繳" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">1,853</td><td data-label="現在剩下" class="px-4 py-3 whitespace-nowrap text-right tabular-nums  max-md:p-0 max-md:flex max-md:items-baseline max-md:justify-between max-md:gap-4 max-md:text-right max-md:before:shrink-0 max-md:before:text-left max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">0</td><td data-label="狀態" class="px-4 py-3   max-md:p-0 max-md:grid max-md:gap-0.5 max-md:before:text-sm max-md:before:font-normal max-md:before:text-[var(--muted)] max-md:before:content-[attr(data-label)]">扣完 12 月剛好用完，116 年 1 月起要照單繳</td></tr></tbody></table></div><p class="text-xs leading-5 text-[var(--muted)] max-md:px-4 max-md:pb-4 max-md:text-sm">出處：11 月財報・預繳餘額</p></section><div class="grid max-w-[900px] gap-3 max-md:rounded-[12px] max-md:border max-md:border-[var(--border)] max-md:bg-[var(--card)] max-md:p-4"><section class="grid gap-1"><p class="text-base leading-7">建議先提醒不夠扣的 9 戶補繳；另外 5 戶下個月初再看一次。</p></section></div></div></section></main></div><!--$--><!--/$--><!--$--><!--/$--></div>
 <nav class="ddshow-bar ddshow-bottom" aria-label="上一頁、下一頁"><a class="ddshow-btn ddshow-prev" href="bill-fix.html">← 上一頁</a><a class="ddshow-btn ddshow-next" href="overview.html"><span class="ddshow-next-long">下一頁：社區概況 →</span><span class="ddshow-next-short">下一頁 →</span></a></nav>
 <div id="ddshow-toast" class="ddshow-toast" role="status" aria-live="polite"></div>
 <script id="ddshow-tap">(function(){

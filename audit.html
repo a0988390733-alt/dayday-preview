@@ -793,6 +793,13 @@
     display: none !important;
   }
 
+  @media (max-width: 767.98px) {
+    [data-finance-layer="page"] h3 {
+      font-size: 1.125rem;
+      line-height: 1.5rem;
+    }
+  }
+
   :where(button, a[href], summary, [role="button"], [role="tab"], [role="menuitem"], input[type="submit"], input[type="button"], input[type="reset"], label:has(input[type="checkbox"], input[type="radio"])) {
     -webkit-tap-highlight-color: transparent;
     touch-action: manipulation;
@@ -3492,10 +3499,6 @@
 
   .max-w-\[min\(480px\,calc\(100vw-48px\)\)\] {
     max-width: min(480px, 100vw - 48px);
-  }
-
-  .max-w-\[min\(960px\,100\%\)\] {
-    max-width: min(960px, 100%);
   }
 
   .max-w-full {
@@ -10721,6 +10724,10 @@
     padding-right: calc(var(--spacing) * 0);
   }
 
+  .last\:pb-0:last-child {
+    padding-bottom: calc(var(--spacing) * 0);
+  }
+
   .odd\:bg-white:nth-child(odd) {
     background-color: var(--color-white);
   }
@@ -12680,14 +12687,170 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:absolute {
+      position: absolute;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:relative {
+      position: relative;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:top-0 {
+      top: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:left-1 {
+      left: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-1 {
+      order: 1;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-2 {
+      order: 2;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-3 {
+      order: 3;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-4 {
+      order: 4;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-5 {
+      order: 5;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-6 {
+      order: 6;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:order-7 {
+      order: 7;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:col-span-2 {
+      grid-column: span 2 / span 2;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mx-4 {
+      margin-inline: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:my-6 {
+      margin-block: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-0 {
+      margin-top: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-1 {
+      margin-top: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-2 {
+      margin-top: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:mt-3\.5 {
       margin-top: calc(var(--spacing) * 3.5);
     }
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:mt-4 {
+      margin-top: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mt-6 {
+      margin-top: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mb-0\! {
+      margin-bottom: calc(var(--spacing) * 0) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:mb-3\.5 {
       margin-bottom: calc(var(--spacing) * 3.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:mb-4 {
+      margin-bottom: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:ml-\[calc\(50\%-50vw\)\] {
+      margin-left: calc(50% - 50vw);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:ml-auto {
+      margin-left: auto;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:block {
+      display: block;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:contents {
+      display: contents;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex {
+      display: flex;
     }
   }
 
@@ -12704,20 +12867,44 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:max-h-\[92px\] {
+      max-height: 92px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:min-h-0 {
+      min-height: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:min-h-11 {
       min-height: calc(var(--spacing) * 11);
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:w-\[920px\] {
-      width: 920px;
+    .max-md\:min-h-\[168px\] {
+      min-height: 168px;
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:w-\[1040px\] {
-      width: 1040px;
+    .max-md\:w-10 {
+      width: calc(var(--spacing) * 10);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:w-\[72px\] {
+      width: 72px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:w-\[76px\] {
+      width: 76px;
     }
   }
 
@@ -12728,8 +12915,8 @@
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:w-max {
-      width: max-content;
+    .max-md\:w-screen {
+      width: 100vw;
     }
   }
 
@@ -12746,8 +12933,20 @@
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:min-w-full {
-      min-width: 100%;
+    .max-md\:shrink-0 {
+      flex-shrink: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:basis-full {
+      flex-basis: 100%;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:grid-flow-row-dense {
+      grid-auto-flow: row dense;
     }
   }
 
@@ -12764,8 +12963,92 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:grid-cols-2\! {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:grid-cols-\[minmax\(0\,1fr\)\] {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex-col {
+      flex-direction: column;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex-col\! {
+      flex-direction: column !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:flex-wrap {
+      flex-wrap: wrap;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-baseline {
+      align-items: baseline;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-center {
+      align-items: center;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-start {
+      align-items: flex-start;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-stretch {
+      align-items: stretch;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:items-stretch\! {
+      align-items: stretch !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:justify-between {
+      justify-content: space-between;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:gap-0 {
       gap: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-0\.5 {
+      gap: calc(var(--spacing) * .5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-1 {
+      gap: calc(var(--spacing) * 1);
     }
   }
 
@@ -12776,20 +13059,144 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:gap-3 {
+      gap: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-4 {
+      gap: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-4\! {
+      gap: calc(var(--spacing) * 4) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-6 {
+      gap: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-8 {
+      gap: calc(var(--spacing) * 8);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where(.max-md\:space-y-2 > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where(.max-md\:space-y-6 > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-x-3 {
+      column-gap: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-y-1 {
+      row-gap: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-y-4 {
+      row-gap: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:gap-y-6 {
+      row-gap: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where(.max-md\:divide-\[var\(--border\)\] > :not(:last-child)) {
+      border-color: var(--border);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:overflow-hidden {
       overflow: hidden;
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:overflow-x-auto {
-      overflow-x: auto;
+    .max-md\:overflow-visible {
+      overflow: visible;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:overflow-y-auto {
+      overflow-y: auto;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-\[12px\] {
+      border-radius: 12px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-\[12px\]\! {
+      border-radius: 12px !important;
     }
   }
 
   @media not (min-width: 48rem) {
     .max-md\:rounded-\[14px\] {
       border-radius: 14px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-lg {
+      border-radius: var(--radius-lg);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-none {
+      border-radius: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-none\! {
+      border-radius: 0 !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-xl {
+      border-radius: var(--radius-xl);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:rounded-xl\! {
+      border-radius: var(--radius-xl) !important;
     }
   }
 
@@ -12801,9 +13208,37 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:border-0 {
+      border-style: var(--tw-border-style);
+      border-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-0\! {
+      border-style: var(--tw-border-style) !important;
+      border-width: 0 !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-x-0 {
+      border-inline-style: var(--tw-border-style);
+      border-inline-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:border-t {
       border-top-style: var(--tw-border-style);
       border-top-width: 1px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-b-0 {
+      border-bottom-style: var(--tw-border-style);
+      border-bottom-width: 0;
     }
   }
 
@@ -12814,8 +13249,56 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:border-\[var\(--border\)\]\! {
+      border-color: var(--border) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:border-slate-100 {
       border-color: var(--color-slate-100);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-slate-300 {
+      border-color: var(--color-slate-300);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:border-transparent {
+      border-color: #0000;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-\[var\(--background\)\] {
+      background-color: var(--background);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-\[var\(--card\)\] {
+      background-color: var(--card);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-\[var\(--card\)\]\! {
+      background-color: var(--card) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-transparent {
+      background-color: #0000;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:bg-transparent\! {
+      background-color: #0000 !important;
     }
   }
 
@@ -12826,8 +13309,50 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:p-0 {
+      padding: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:p-0\! {
+      padding: calc(var(--spacing) * 0) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:p-3\.5 {
       padding: calc(var(--spacing) * 3.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:p-4 {
+      padding: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:p-4\! {
+      padding: calc(var(--spacing) * 4) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:px-1\.5 {
+      padding-inline: calc(var(--spacing) * 1.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:px-2 {
+      padding-inline: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:px-3 {
+      padding-inline: calc(var(--spacing) * 3);
     }
   }
 
@@ -12838,8 +13363,44 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:px-4 {
+      padding-inline: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-1 {
+      padding-block: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-2 {
+      padding-block: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-3 {
+      padding-block: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:py-3\.5 {
       padding-block: calc(var(--spacing) * 3.5);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-4 {
+      padding-block: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:py-\[9px\] {
+      padding-block: 9px;
     }
   }
 
@@ -12850,8 +13411,83 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:pt-2 {
+      padding-top: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pt-4 {
+      padding-top: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pt-6 {
+      padding-top: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pr-4 {
+      padding-right: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pb-0 {
+      padding-bottom: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pb-3 {
+      padding-bottom: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pb-4 {
+      padding-bottom: calc(var(--spacing) * 4);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pl-0 {
+      padding-left: calc(var(--spacing) * 0);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:pl-12 {
+      padding-left: calc(var(--spacing) * 12);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:text-right {
       text-align: right;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-2xl {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-base {
+      font-size: var(--text-base);
+      line-height: var(--tw-leading, var(--text-base--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-lg {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
     }
   }
 
@@ -12863,20 +13499,183 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:text-sm\! {
+      font-size: var(--text-sm) !important;
+      line-height: var(--tw-leading, var(--text-sm--line-height)) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-xs\! {
+      font-size: var(--text-xs) !important;
+      line-height: var(--tw-leading, var(--text-xs--line-height)) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:text-\[15px\] {
       font-size: 15px;
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:\[background\:linear-gradient\(to_left\,\#fff_40\%\,transparent\)_right_center\/32px_100\%_no-repeat_local\,radial-gradient\(farthest-side_at_100\%_50\%\,rgb\(0_0_0\/0\.18\)\,transparent\)_right_center\/12px_100\%_no-repeat_scroll\,\#fff\] {
-      background: linear-gradient(to left, #fff 40%, #0000) 100% / 32px 100% no-repeat local, radial-gradient(farthest-side at 100%, #0000002e, #0000) 100% / 12px 100% no-repeat, #fff;
+    .max-md\:leading-5 {
+      --tw-leading: calc(var(--spacing) * 5);
+      line-height: calc(var(--spacing) * 5);
     }
   }
 
   @media not (min-width: 48rem) {
-    .max-md\:\[background\:linear-gradient\(to_left\,var\(--background\)_40\%\,transparent\)_right_center\/32px_100\%_no-repeat_local\,radial-gradient\(farthest-side_at_100\%_50\%\,rgb\(0_0_0\/0\.18\)\,transparent\)_right_center\/12px_100\%_no-repeat_scroll\] {
-      background: linear-gradient(to left,var(--background) 40%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,#0000002e,transparent) right center/12px 100% no-repeat scroll;
+    .max-md\:leading-6 {
+      --tw-leading: calc(var(--spacing) * 6);
+      line-height: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:leading-7 {
+      --tw-leading: calc(var(--spacing) * 7);
+      line-height: calc(var(--spacing) * 7);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:leading-8 {
+      --tw-leading: calc(var(--spacing) * 8);
+      line-height: calc(var(--spacing) * 8);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:font-bold {
+      --tw-font-weight: var(--font-weight-bold);
+      font-weight: var(--font-weight-bold);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:font-semibold {
+      --tw-font-weight: var(--font-weight-semibold);
+      font-weight: var(--font-weight-semibold);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:wrap-normal {
+      overflow-wrap: normal;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:whitespace-normal {
+      white-space: normal;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:whitespace-nowrap {
+      white-space: nowrap;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-\[\#5f6673\] {
+      color: #5f6673;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-\[var\(--foreground\)\] {
+      color: var(--foreground);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-\[var\(--muted\)\] {
+      color: var(--muted);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-emerald-800 {
+      color: var(--color-emerald-800);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:text-slate-950 {
+      color: var(--color-slate-950);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:tabular-nums {
+      --tw-numeric-spacing: tabular-nums;
+      font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:shadow-none {
+      --tw-shadow: 0 0 #0000;
+      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :is(.max-md\:\*\:w-full > *) {
+      width: 100%;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:mr-1:before {
+      content: var(--tw-content);
+      margin-right: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:shrink-0:before {
+      content: var(--tw-content);
+      flex-shrink: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:text-left:before {
+      content: var(--tw-content);
+      text-align: left;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:text-sm:before {
+      content: var(--tw-content);
+      font-size: var(--text-sm);
+      line-height: var(--tw-leading, var(--text-sm--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:font-normal:before {
+      content: var(--tw-content);
+      --tw-font-weight: var(--font-weight-normal);
+      font-weight: var(--font-weight-normal);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:text-\[var\(--muted\)\]:before {
+      content: var(--tw-content);
+      color: var(--muted);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:before\:content-\[attr\(data-label\)\]:before {
+      --tw-content: attr(data-label);
+      content: var(--tw-content);
     }
   }
 
@@ -12884,6 +13683,50 @@
     .max-md\:first\:border-t-0:first-child {
       border-top-style: var(--tw-border-style);
       border-top-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:last\:border-b-0:last-child {
+      border-bottom-style: var(--tw-border-style);
+      border-bottom-width: 0;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:empty\:hidden:empty {
+      display: none;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:disabled\:invisible:disabled {
+      visibility: hidden;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:rounded-lg {
+      border-radius: var(--radius-lg);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:border-transparent {
+      border-color: #0000;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:bg-\[var\(--background\)\] {
+      background-color: var(--background);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    :where([data-finance-layer="section"]) .max-md\:in-data-\[finance-layer\=section\]\:shadow-none {
+      --tw-shadow: 0 0 #0000;
+      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
     }
   }
 
@@ -14959,6 +15802,38 @@
     width: calc(var(--spacing) * 5);
   }
 
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:block strong {
+      display: block;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:text-lg strong {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:leading-6 strong {
+      --tw-leading: calc(var(--spacing) * 6);
+      line-height: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:wrap-normal strong {
+      overflow-wrap: normal;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_strong\]\:whitespace-nowrap strong {
+      white-space: nowrap;
+    }
+  }
+
   .\[\&_svg\]\:h-6 svg {
     height: calc(var(--spacing) * 6);
   }
@@ -14983,6 +15858,12 @@
     width: 18px !important;
   }
 
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&_textarea\]\:basis-full textarea {
+      flex-basis: 100%;
+    }
+  }
+
   .\[\&\:\:-webkit-details-marker\]\:hidden::-webkit-details-marker {
     display: none;
   }
@@ -14995,12 +15876,80 @@
     flex-wrap: wrap;
   }
 
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:rounded-lg > * {
+      border-radius: var(--radius-lg);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:rounded-xl\! > * {
+      border-radius: var(--radius-xl) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:bg-\[var\(--background\)\]\! > * {
+      background-color: var(--background) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:p-4\! > * {
+      padding: calc(var(--spacing) * 4) !important;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:px-2 > * {
+      padding-inline: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:px-3 > * {
+      padding-inline: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\]\:py-2 > * {
+      padding-block: calc(var(--spacing) * 2);
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\:last-child\]\:col-span-2 > :last-child {
+      grid-column: span 2 / span 2;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>\*\:last-child\:nth-child\(odd\)\]\:col-span-2 > :last-child:nth-child(odd) {
+      grid-column: span 2 / span 2;
+    }
+  }
+
   .\[\&\>button\]\:w-full > button {
     width: 100%;
   }
 
   .\[\&\>div\>button\]\:w-full > div > button {
     width: 100%;
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>h1\]\:text-lg > h1 {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[\&\>h1\]\:leading-6 > h1 {
+      --tw-leading: calc(var(--spacing) * 6);
+      line-height: calc(var(--spacing) * 6);
+    }
   }
 
   button:disabled:where(:not([aria-busy="true"])), input:where([type="submit"], [type="button"], [type="reset"]):disabled:where(:not([aria-busy="true"])), [aria-disabled="true"]:where(:not([aria-busy="true"])) {
@@ -15116,6 +16065,31 @@ body {
 
   body {
     overflow-wrap: anywhere;
+  }
+
+  [data-finance-layer="page"] {
+    --muted: #5f6673;
+    --text-xs: .875rem;
+    --text-xs--line-height: 1.25rem;
+    --text-sm: 1rem;
+    --text-sm--line-height: 1.5rem;
+    --text-xl: 1.125rem;
+    --text-xl--line-height: 1.5rem;
+    --text-4xl: 1.5rem;
+    --text-4xl--line-height: 2rem;
+  }
+
+  [data-finance-layer="page"] :is(.text-\[8px\], .text-\[9px\], .text-\[10px\], .text-\[11px\]) {
+    font-size: .75rem;
+    line-height: 1rem;
+  }
+
+  [data-finance-layer="page"] .text-slate-400 {
+    color: var(--color-slate-500);
+  }
+
+  [data-finance-layer="page"] .text-slate-500 {
+    color: var(--color-slate-600);
   }
 }
 
@@ -16294,9 +17268,9 @@ html[data-cc-style="craft"] .cc-page-canvas {
 <style>
 html,body{background:var(--background,#f5f5f7)}
 .ddshow-content{padding-top:48px;padding-bottom:calc(56px + env(safe-area-inset-bottom, 0px))}
-.ddshow-content>main,.ddshow-content>[data-preview-page]>main{padding-left:16px!important;padding-right:16px!important}
 .ddshow-content .min-h-screen{min-height:0!important}
-.ddshow-content .truncate{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere}
+.ddshow-content>main{padding-top:24px!important;padding-bottom:24px!important}
+.ddshow-content [role=dialog][data-finance-page]>header:first-child{padding-top:0!important}
 .ddshow-content :is(a,button,input,select,textarea,label,summary,option,[role=button],[role=link],[role=tab],[role=checkbox],[role=radio],[role=switch],[role=menuitem],[role=option],[tabindex],[contenteditable]){pointer-events:none!important;cursor:default!important}
 .ddshow-content [data-ddshow-scroll]{pointer-events:auto!important}
 </style>
@@ -16320,7 +17294,7 @@ html,body{background:var(--background,#f5f5f7)}
 </head>
 <body class="antialiased">
 <nav class="ddshow-bar ddshow-top" aria-label="頁面切換"><a class="ddshow-btn" href="index.html">← 目錄</a><span class="ddshow-center"><span class="ddshow-name">遠端稽核</span><span class="ddshow-count">19 / 21</span></span></nav>
-<div class="ddshow-content"><main class="min-h-screen bg-[var(--background)] px-2.5 py-2 md:px-3 md:py-1"><div class="space-y-1.5"><div data-workspace-layout="wide" class="w-full space-y-2"><div class="grid gap-3 lg:grid-cols-[190px_1fr]" style="grid-template-columns: minmax(0px, 1fr) !important;"><section data-finance-layer="page" data-finance-page="audit" class="min-w-0 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-3 shadow-sm sm:p-4"><div class="space-y-3"><div><h2 class="text-2xl font-bold leading-8 text-[var(--foreground)]" data-ddshow-title="">遠端稽核</h2><p class="mt-0.5 max-w-5xl text-sm leading-5 text-[var(--muted)]">高權限可以查看本社區的財報、憑證與異動軌跡，發現問題時附說明要求補正。</p></div><section data-finance-layer="section" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4"><div data-finance-layer="panel" class="rounded-xl border border-slate-200 bg-[var(--card)] p-4"><div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"><div><p class="text-sm font-semibold">晴川社區 ・ 2026-07</p><p class="mt-1 text-xs text-[var(--muted)]">待覆核 0 筆・已應用 0 筆</p></div><span class="rounded-full px-3 py-1 text-xs font-medium bg-emerald-50 text-emerald-800">無待審事項</span></div></div></section><section data-finance-layer="section" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4"><div data-finance-layer="panel" class="rounded-xl border border-slate-200 bg-[var(--card)] p-4"><p class="text-sm font-semibold">建立稽核更正申請</p><div class="mt-4 grid gap-2 sm:grid-cols-2"><button type="button" class="rounded-lg border px-3 py-2 text-left transition border-[var(--primary)] bg-[var(--primary-soft)] text-blue-950" aria-pressed="true" data-finance-control="choice-card" data-state="active" tabindex="-1"><span class="block text-base font-semibold leading-5">補說明／補文件</span><span class="mt-0.5 block text-sm leading-4 text-blue-700">原金額正確，只補充查帳依據</span></button><button type="button" class="rounded-lg border px-3 py-2 text-left transition border-slate-200 bg-white text-[var(--foreground)] hover:border-blue-300 hover:bg-[var(--primary-soft)]" aria-pressed="false" data-finance-control="choice-card" data-state="idle" tabindex="-1"><span class="block text-base font-semibold leading-5">金額或科目錯誤</span><span class="mt-0.5 block text-sm leading-4 text-[var(--muted)]">核准後建立相反分錄，不偷改舊帳</span></button></div><div class="mt-4 grid gap-4 sm:grid-cols-2"><label class="block"><span class="mb-0.5 block text-sm font-medium leading-5 text-[var(--foreground)]"><span>發現什麼問題？</span></span><textarea rows="4" maxlength="1000" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-base leading-5 text-[var(--foreground)] outline-none transition focus:border-[var(--primary)] focus:ring-2 focus:ring-blue-100 md:py-1.5" placeholder="例如：五月維修費缺少驗收說明" readonly="" tabindex="-1" style="overflow: hidden !important; resize: none !important;"></textarea></label><label class="block"><span class="mb-0.5 block text-sm font-medium leading-5 text-[var(--foreground)]"><span>建議補上什麼說明？</span></span><textarea rows="4" maxlength="3000" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-base leading-5 text-[var(--foreground)] outline-none transition focus:border-[var(--primary)] focus:ring-2 focus:ring-blue-100 md:py-1.5" placeholder="例如：完成日、驗收人、決議或憑證來源" readonly="" tabindex="-1" style="overflow: hidden !important; resize: none !important;"></textarea></label><label class="block"><span class="mb-0.5 block text-sm font-medium leading-5 text-[var(--foreground)]"><span>風險等級</span></span><div role="radiogroup" aria-label="風險等級" class="flex flex-wrap gap-2 "><button type="button" class="flex min-h-[46px] flex-col justify-start rounded-lg border px-2.5 py-1 text-left text-sm leading-5 transition border-slate-200 bg-white text-[var(--foreground)] hover:border-blue-300 hover:bg-[var(--primary-soft)]" role="radio" aria-checked="false" data-finance-control="choice" data-state="idle" tabindex="-1"><span class="block">低</span><span aria-hidden="false" class="mt-0.5 block min-h-4 text-xs leading-4 font-normal text-[var(--muted)]">說明性補件</span></button><button type="button" class="flex min-h-[46px] flex-col justify-start rounded-lg border px-2.5 py-1 text-left text-sm leading-5 transition border-[var(--primary)] bg-[var(--primary-soft)] font-semibold text-blue-950" role="radio" aria-checked="true" data-finance-control="choice" data-state="active" tabindex="-1"><span class="block">中</span><span aria-hidden="false" class="mt-0.5 block min-h-4 text-xs leading-4 font-normal text-blue-700">影響財報理解</span></button><button type="button" class="flex min-h-[46px] flex-col justify-start rounded-lg border px-2.5 py-1 text-left text-sm leading-5 transition border-slate-200 bg-white text-[var(--foreground)] hover:border-blue-300 hover:bg-[var(--primary-soft)]" role="radio" aria-checked="false" data-finance-control="choice" data-state="idle" tabindex="-1"><span class="block">高</span><span aria-hidden="false" class="mt-0.5 block min-h-4 text-xs leading-4 font-normal text-[var(--muted)]">可能金額或科目錯誤</span></button></div></label></div><button type="button" class="mt-4 w-full rounded-xl bg-[var(--primary)] px-4 py-3 text-sm font-semibold text-white disabled:opacity-50" tabindex="-1">建立更正申請</button></div></section><section data-finance-layer="section" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4"><h3 class="text-sm font-semibold">更正與覆核紀錄</h3><p data-finance-layer="panel" class="rounded-xl border border-slate-200 bg-[var(--card)] mt-3 px-4 py-3 text-sm text-[var(--muted)]">目前沒有稽核更正申請。</p></section><p class="text-xs leading-5 text-[var(--muted)]">權限原則：高權限都可查帳、申請更正與核准，但申請人不能核准自己的更正。任何更正都會保留原值、原因、操作者與核准者。</p><p class="rounded-xl bg-amber-50 px-4 py-3 text-xs leading-5 text-amber-900">說明性問題會追加稽核附註；金額或科目錯誤會由 CEO 核准後建立相反分錄。兩種方式都永久保留原始資料、申請人、核准人與原因。</p></div></section></div></div></div></main><!--$--><!--/$--><!--$--><!--/$--></div>
+<div class="ddshow-content"><main class="min-h-screen bg-[var(--background)] px-4 py-2 md:px-3 md:py-1"><div class="space-y-1.5"><div data-workspace-layout="wide" class="w-full space-y-2"><div class="grid gap-3 max-md:gap-6 lg:grid-cols-[190px_1fr]" style="grid-template-columns: minmax(0px, 1fr) !important;"><section data-finance-layer="page" data-finance-page="audit" class="min-w-0 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-3 shadow-sm sm:p-4 max-md:rounded-none max-md:border-0 max-md:bg-transparent max-md:p-0! max-md:shadow-none"><div class="space-y-3 max-md:space-y-6"><div><h2 class="text-2xl font-bold leading-8 text-[var(--foreground)]" data-ddshow-title="">遠端稽核</h2><p class="mt-0.5 max-w-5xl text-sm leading-5 text-[var(--muted)]">高權限可以查看本社區的財報、憑證與異動軌跡，發現問題時附說明要求補正。</p></div><section data-finance-layer="section" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4 max-md:rounded-xl max-md:border-[var(--border)] max-md:bg-[var(--card)] max-md:p-4 max-md:border-0! max-md:bg-transparent! max-md:p-0!"><div data-finance-layer="panel" class="rounded-xl border border-slate-200 bg-[var(--card)] max-md:in-data-[finance-layer=section]:rounded-lg max-md:in-data-[finance-layer=section]:border-transparent max-md:in-data-[finance-layer=section]:bg-[var(--background)] max-md:in-data-[finance-layer=section]:shadow-none p-4 max-md:rounded-xl! max-md:border-[var(--border)]! max-md:bg-[var(--card)]! max-md:p-4!"><div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"><div><p class="text-sm font-semibold">晴川社區 ・ 2026-07</p><p class="mt-1 text-xs text-[var(--muted)]">待覆核 0 筆・已應用 0 筆</p></div><span class="rounded-full px-3 py-1 text-xs font-medium bg-emerald-50 text-emerald-800">無待審事項</span></div></div></section><section data-finance-layer="section" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4 max-md:rounded-xl max-md:border-[var(--border)] max-md:bg-[var(--card)] max-md:p-4 max-md:border-0! max-md:bg-transparent! max-md:p-0!"><div data-finance-layer="panel" class="rounded-xl border border-slate-200 bg-[var(--card)] max-md:in-data-[finance-layer=section]:rounded-lg max-md:in-data-[finance-layer=section]:border-transparent max-md:in-data-[finance-layer=section]:bg-[var(--background)] max-md:in-data-[finance-layer=section]:shadow-none p-4 max-md:rounded-xl! max-md:border-[var(--border)]! max-md:bg-[var(--card)]! max-md:p-4!"><p class="text-sm font-semibold">建立稽核更正申請</p><div class="mt-4 grid gap-2 sm:grid-cols-2"><button type="button" class="rounded-lg border px-3 py-2 text-left transition border-[var(--primary)] bg-[var(--primary-soft)] text-blue-950" aria-pressed="true" data-finance-control="choice-card" data-state="active" tabindex="-1"><span class="block text-base font-semibold leading-5">補說明／補文件</span><span class="mt-0.5 block text-sm leading-4 text-blue-700">原金額正確，只補充查帳依據</span></button><button type="button" class="rounded-lg border px-3 py-2 text-left transition border-slate-200 bg-white text-[var(--foreground)] hover:border-blue-300 hover:bg-[var(--primary-soft)]" aria-pressed="false" data-finance-control="choice-card" data-state="idle" tabindex="-1"><span class="block text-base font-semibold leading-5">金額或科目錯誤</span><span class="mt-0.5 block text-sm leading-4 text-[var(--muted)]">核准後建立相反分錄，不偷改舊帳</span></button></div><div class="mt-4 grid gap-4 sm:grid-cols-2"><label class="block"><span class="mb-0.5 block text-sm font-medium leading-5 text-[var(--foreground)]"><span>發現什麼問題？</span></span><textarea rows="4" maxlength="1000" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-base leading-5 text-[var(--foreground)] outline-none transition focus:border-[var(--primary)] focus:ring-2 focus:ring-blue-100 md:py-1.5" placeholder="例如：五月維修費缺少驗收說明" readonly="" tabindex="-1" style="overflow: hidden !important; resize: none !important;"></textarea></label><label class="block"><span class="mb-0.5 block text-sm font-medium leading-5 text-[var(--foreground)]"><span>建議補上什麼說明？</span></span><textarea rows="4" maxlength="3000" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-base leading-5 text-[var(--foreground)] outline-none transition focus:border-[var(--primary)] focus:ring-2 focus:ring-blue-100 md:py-1.5" placeholder="例如：完成日、驗收人、決議或憑證來源" readonly="" tabindex="-1" style="overflow: hidden !important; resize: none !important;"></textarea></label><label class="block"><span class="mb-0.5 block text-sm font-medium leading-5 text-[var(--foreground)]"><span>風險等級</span></span><div role="radiogroup" aria-label="風險等級" class="flex flex-wrap gap-2 "><button type="button" class="flex min-h-[46px] flex-col justify-start rounded-lg border px-2.5 py-1 text-left text-sm leading-5 transition border-slate-200 bg-white text-[var(--foreground)] hover:border-blue-300 hover:bg-[var(--primary-soft)]" role="radio" aria-checked="false" data-finance-control="choice" data-state="idle" tabindex="-1"><span class="block">低</span><span aria-hidden="false" class="mt-0.5 block min-h-4 text-xs leading-4 font-normal text-[var(--muted)]">說明性補件</span></button><button type="button" class="flex min-h-[46px] flex-col justify-start rounded-lg border px-2.5 py-1 text-left text-sm leading-5 transition border-[var(--primary)] bg-[var(--primary-soft)] font-semibold text-blue-950" role="radio" aria-checked="true" data-finance-control="choice" data-state="active" tabindex="-1"><span class="block">中</span><span aria-hidden="false" class="mt-0.5 block min-h-4 text-xs leading-4 font-normal text-blue-700">影響財報理解</span></button><button type="button" class="flex min-h-[46px] flex-col justify-start rounded-lg border px-2.5 py-1 text-left text-sm leading-5 transition border-slate-200 bg-white text-[var(--foreground)] hover:border-blue-300 hover:bg-[var(--primary-soft)]" role="radio" aria-checked="false" data-finance-control="choice" data-state="idle" tabindex="-1"><span class="block">高</span><span aria-hidden="false" class="mt-0.5 block min-h-4 text-xs leading-4 font-normal text-[var(--muted)]">可能金額或科目錯誤</span></button></div></label></div><button type="button" class="mt-4 w-full rounded-xl bg-[var(--primary)] px-4 py-3 text-sm font-semibold text-white disabled:opacity-50" tabindex="-1">建立更正申請</button></div></section><section data-finance-layer="section" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4 max-md:rounded-xl max-md:border-[var(--border)] max-md:bg-[var(--card)] max-md:p-4"><h3 class="text-sm font-semibold max-md:text-lg">更正與覆核紀錄</h3><p data-finance-layer="panel" class="rounded-xl border border-slate-200 bg-[var(--card)] max-md:in-data-[finance-layer=section]:rounded-lg max-md:in-data-[finance-layer=section]:border-transparent max-md:in-data-[finance-layer=section]:bg-[var(--background)] max-md:in-data-[finance-layer=section]:shadow-none mt-3 px-4 py-3 text-sm text-[var(--muted)]">目前沒有稽核更正申請。</p></section><p class="text-xs leading-5 text-[var(--muted)]">權限原則：高權限都可查帳、申請更正與核准，但申請人不能核准自己的更正。任何更正都會保留原值、原因、操作者與核准者。</p><p class="rounded-xl bg-amber-50 px-4 py-3 text-xs leading-5 text-amber-900">說明性問題會追加稽核附註；金額或科目錯誤會由 CEO 核准後建立相反分錄。兩種方式都永久保留原始資料、申請人、核准人與原因。</p></div></section></div></div></div></main><!--$--><!--/$--><!--$--><!--/$--></div>
 <nav class="ddshow-bar ddshow-bottom" aria-label="上一頁、下一頁"><a class="ddshow-btn ddshow-prev" href="reports.html">← 上一頁</a><a class="ddshow-btn ddshow-next" href="accounting-overview.html"><span class="ddshow-next-long">下一頁：帳務總覽 →</span><span class="ddshow-next-short">下一頁 →</span></a></nav>
 <div id="ddshow-toast" class="ddshow-toast" role="status" aria-live="polite"></div>
 <script id="ddshow-tap">(function(){
