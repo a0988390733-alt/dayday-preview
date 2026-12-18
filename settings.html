@@ -10320,6 +10320,10 @@
     --muted: #1e293b;
   }
 
+  .\[background\:linear-gradient\(to_left\,var\(--card\)_40\%\,transparent\)_right_center\/32px_100\%_no-repeat_local\,radial-gradient\(farthest-side_at_100\%_50\%\,rgb\(0_0_0\/0\.18\)\,transparent\)_right_center\/12px_100\%_no-repeat_scroll\] {
+    background: linear-gradient(to left,var(--card) 40%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,#0000002e,transparent) right center/12px 100% no-repeat scroll;
+  }
+
   .\[case\:abc-999\] {
     case: abc-999;
   }
@@ -13640,6 +13644,12 @@
   }
 
   @media (min-width: 48rem) {
+    .md\:gap-8 {
+      gap: calc(var(--spacing) * 8);
+    }
+  }
+
+  @media (min-width: 48rem) {
     .md\:gap-x-4 {
       column-gap: calc(var(--spacing) * 4);
     }
@@ -16251,10 +16261,24 @@ html,body{background:var(--background,#f5f5f7)}
 .ddshow-side{flex:none;display:flex;gap:4px}
 .ddshow-btn{flex:none;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 8px;border-radius:8px;font-size:15px;line-height:20px;font-weight:600;color:#1a73e8;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
 .ddshow-btn:active{background:#eef4fd}
+
+.ddshow-toast{position:fixed;left:50%;bottom:calc(32px + env(safe-area-inset-bottom, 0px));transform:translateX(-50%);z-index:2147483646;box-sizing:border-box;width:max-content;max-width:calc(100vw - 32px);padding:12px 16px;border-radius:12px;background:#1f2937;color:#fff;font-size:15px;line-height:20px;font-weight:500;text-align:center;font-family:ui-sans-serif,system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.2);opacity:0;visibility:hidden;pointer-events:none;transition:opacity 150ms ease,visibility 0s linear 150ms}
+.ddshow-toast.ddshow-toast-on{opacity:1;visibility:visible;transition:opacity 150ms ease,visibility 0s}
 </style>
 </head>
 <body class="antialiased">
 <nav class="ddshow-bar" aria-label="頁面切換"><a class="ddshow-btn" href="index.html">← 目錄</a><span class="ddshow-side"><a class="ddshow-btn" href="accounting-overview.html">上一頁</a></span></nav>
 <div class="ddshow-content"><main class="min-h-screen bg-[var(--background)] px-2.5 py-2 md:px-3 md:py-1"><div class="space-y-1.5"><div data-workspace-layout="wide" class="w-full space-y-2"><div class="grid gap-3 lg:grid-cols-[190px_1fr]" style="grid-template-columns: minmax(0px, 1fr) !important;"><section data-finance-layer="page" data-finance-page="settings" class="min-w-0 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-3 shadow-sm sm:p-4"><div class="space-y-3"><div><h2 class="text-2xl font-bold leading-8 text-[var(--foreground)]">設定</h2><p class="mt-0.5 max-w-5xl text-sm leading-5 text-[var(--muted)]">這裡放使用帳務功能之前要先準備好的東西。第一次使用請從「起始資料匯入」開始：貼住戶名冊、每一戶的欠繳或預繳餘額、其他期初。有完整舊帳、想連歷史明細一起搬進來的社區，再用「歷史帳資料包」。</p></div><section data-finance-layer="section" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4 grid gap-4 md:grid-cols-2"><button type="button" class="rounded-2xl border border-slate-200 bg-white p-5 text-left transition hover:border-blue-300 hover:bg-blue-50" tabindex="-1"><p class="text-xs font-semibold tracking-[0.14em] text-[var(--primary)]">畫面偏好</p><h3 class="mt-2 text-lg font-bold text-[var(--foreground)]">視覺設定</h3><p class="mt-2 text-sm leading-6 text-[var(--muted)]">選擇 CheckCheck 的 12 種配色，並調整財務工作區寬度；設定只保存在目前瀏覽器。</p><span class="mt-4 inline-flex rounded-lg bg-[var(--primary)] px-3 py-2 text-xs font-semibold text-white">開啟視覺設定 →</span></button><button type="button" class="rounded-2xl border border-slate-200 bg-white p-5 text-left transition hover:border-blue-300 hover:bg-blue-50" tabindex="-1"><p class="text-xs font-semibold tracking-[0.14em] text-[var(--primary)]">請款資料基礎</p><h3 class="mt-2 text-lg font-bold text-[var(--foreground)]">廠商資料設定</h3><p class="mt-2 text-sm leading-6 text-[var(--muted)]">預先保存請款抬頭、統編、銀行帳戶與固定支出項目；建立請款單時自動帶入並留下快照。</p><span class="mt-4 inline-flex rounded-lg bg-[var(--primary)] px-3 py-2 text-xs font-semibold text-white">開啟廠商設定・3 家 →</span></button><button type="button" class="rounded-2xl border border-slate-200 bg-white p-5 text-left transition hover:border-blue-300 hover:bg-blue-50" tabindex="-1"><p class="text-xs font-semibold tracking-[0.14em] text-[var(--primary)]">帳務基礎</p><h3 class="mt-2 text-lg font-bold text-[var(--foreground)]">收費規則</h3><p class="mt-2 text-sm leading-6 text-[var(--muted)]">設定收費週期、每坪金額、車位、空屋減免、預繳折扣與欠費催收規則，送審後才會建立新版本。</p><span class="mt-4 inline-flex rounded-lg bg-[var(--primary)] px-3 py-2 text-xs font-semibold text-white">開啟收費規則 →</span></button><button type="button" class="rounded-2xl border border-orange-300 bg-orange-50 p-5 text-left transition hover:border-orange-400 hover:bg-orange-100" tabindex="-1"><p class="text-xs font-semibold tracking-[0.14em] text-orange-800">第一次使用先做這個</p><h3 class="mt-2 text-lg font-bold text-[var(--foreground)]">起始資料匯入</h3><p class="mt-2 text-sm leading-6 text-[var(--muted)]">把住戶名冊、每一戶到基準日為止的欠繳或預繳餘額、零用金與銀行存款貼進來，核對總數後開帳。開帳前不會寫進帳簿；開帳後如果帳簿還沒有其他異動，可以撤銷重來。</p><span class="mt-4 inline-flex rounded-lg bg-orange-700 px-3 py-2 text-xs font-semibold text-white">開啟起始資料匯入 →</span></button><button type="button" class="rounded-2xl border border-slate-200 bg-white p-5 text-left transition hover:border-blue-300 hover:bg-blue-50" tabindex="-1"><p class="text-xs font-semibold tracking-[0.14em] text-[var(--primary)]">整本歷史帳要一起搬時</p><h3 class="mt-2 text-lg font-bold text-[var(--foreground)]">歷史帳資料包（12 分頁）</h3><p class="mt-2 text-sm leading-6 text-[var(--muted)]">適合有完整舊帳、想連歷史收款、支出與銀行流水一起搬進來的社區。下載資料包填好再上傳，系統會先核對控制總額，確認後才會處理。</p><span class="mt-4 inline-flex rounded-lg bg-[var(--primary)] px-3 py-2 text-xs font-semibold text-white">開啟資料包與匯入 →</span></button><div class="rounded-2xl border border-dashed border-slate-300 bg-slate-50 p-5"><p class="text-xs font-semibold tracking-[0.14em] text-[var(--muted)]">匯入後</p><h3 class="mt-2 text-lg font-bold text-[var(--foreground)]">補齊住戶收費資料</h3><p class="mt-2 text-sm leading-6 text-[var(--muted)]">匯入住戶主檔後，到「住戶收費資料」設定坪數、空屋狀態與汽車／機車位，系統才會試算新一期應收。</p></div></section><section data-finance-layer="section" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4"><div data-finance-layer="panel" class="rounded-xl border border-slate-200 bg-[var(--card)] px-4 py-3 text-sm leading-6 text-[var(--foreground)]">目前工作區共有 <span class="font-bold">150 戶</span>。在起始資料匯入貼上名冊時，系統會分出哪些是新增、哪些已經有；沒有貼名冊就沿用目前的住戶。</div></section></div></section></div></div></div></main><!--$--><!--/$--><!--$--><!--/$--></div>
+<div id="ddshow-toast" class="ddshow-toast" role="status" aria-live="polite"></div>
+<script id="ddshow-tap">(function(){
+var MSG="您尚未取得權限，僅能預覽。",SEL="input:not([type=hidden]),textarea,select,button,a,summary,[role=button],[role=link],[role=checkbox],[role=radio],[role=switch],[role=tab],[role=menuitem],[role=option],[data-ddshow-field]",MS=1000;
+var content=document.querySelector('.ddshow-content'),toast=document.getElementById('ddshow-toast'),timer=0,start=null;
+function isControl(el){if(!el||!content||!content.contains(el))return false;if(el.closest(SEL))return true;var lab=el.closest('label');return !!(lab&&lab.querySelector('input,select,textarea'));}
+function hit(x,y){var top=document.elementFromPoint(x,y);if(!top||!content||!content.contains(top))return false;if(isControl(top))return true;var list=top.querySelectorAll(SEL+',label');for(var i=0;i<list.length;i++){var el=list[i],r=el.getBoundingClientRect();if(r.width&&r.height&&x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom){if(el.tagName!=='LABEL'||el.querySelector('input,select,textarea'))return true;}}return false;}
+function show(){toast.textContent=MSG;toast.classList.add('ddshow-toast-on');clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('ddshow-toast-on');},MS);}
+document.addEventListener('pointerdown',function(e){start=(e.isPrimary&&!(e.button>0))?{x:e.clientX,y:e.clientY,id:e.pointerId}:null;},true);
+document.addEventListener('pointercancel',function(){start=null;},true);
+document.addEventListener('pointerup',function(e){var s=start;start=null;if(!s||s.id!==e.pointerId)return;if(Math.abs(e.clientX-s.x)>10||Math.abs(e.clientY-s.y)>10)return;if(e.target&&e.target.closest&&e.target.closest('.ddshow-bar'))return;if(hit(e.clientX,e.clientY))show();},true);
+})();</script>
 </body>
 </html>

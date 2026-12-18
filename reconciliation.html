@@ -10320,6 +10320,10 @@
     --muted: #1e293b;
   }
 
+  .\[background\:linear-gradient\(to_left\,var\(--card\)_40\%\,transparent\)_right_center\/32px_100\%_no-repeat_local\,radial-gradient\(farthest-side_at_100\%_50\%\,rgb\(0_0_0\/0\.18\)\,transparent\)_right_center\/12px_100\%_no-repeat_scroll\] {
+    background: linear-gradient(to left,var(--card) 40%,transparent) right center/32px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,#0000002e,transparent) right center/12px 100% no-repeat scroll;
+  }
+
   .\[case\:abc-999\] {
     case: abc-999;
   }
@@ -13640,6 +13644,12 @@
   }
 
   @media (min-width: 48rem) {
+    .md\:gap-8 {
+      gap: calc(var(--spacing) * 8);
+    }
+  }
+
+  @media (min-width: 48rem) {
     .md\:gap-x-4 {
       column-gap: calc(var(--spacing) * 4);
     }
@@ -16251,10 +16261,24 @@ html,body{background:var(--background,#f5f5f7)}
 .ddshow-side{flex:none;display:flex;gap:4px}
 .ddshow-btn{flex:none;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 8px;border-radius:8px;font-size:15px;line-height:20px;font-weight:600;color:#1a73e8;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
 .ddshow-btn:active{background:#eef4fd}
+
+.ddshow-toast{position:fixed;left:50%;bottom:calc(32px + env(safe-area-inset-bottom, 0px));transform:translateX(-50%);z-index:2147483646;box-sizing:border-box;width:max-content;max-width:calc(100vw - 32px);padding:12px 16px;border-radius:12px;background:#1f2937;color:#fff;font-size:15px;line-height:20px;font-weight:500;text-align:center;font-family:ui-sans-serif,system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.2);opacity:0;visibility:hidden;pointer-events:none;transition:opacity 150ms ease,visibility 0s linear 150ms}
+.ddshow-toast.ddshow-toast-on{opacity:1;visibility:visible;transition:opacity 150ms ease,visibility 0s}
 </style>
 </head>
 <body class="antialiased">
 <nav class="ddshow-bar" aria-label="頁面切換"><a class="ddshow-btn" href="index.html">← 目錄</a><span class="ddshow-side"><a class="ddshow-btn" href="petty-cash.html">上一頁</a><a class="ddshow-btn" href="budgets.html">下一頁</a></span></nav>
 <div class="ddshow-content"><main class="min-h-screen bg-[var(--background)] px-2.5 py-2 md:px-3 md:py-1"><div class="space-y-1.5"><div data-workspace-layout="wide" class="w-full space-y-2"><div class="grid gap-3 lg:grid-cols-[190px_1fr]" style="grid-template-columns: minmax(0px, 1fr) !important;"><section data-finance-layer="page" data-finance-page="reconciliation" class="min-w-0 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-3 shadow-sm sm:p-4"><div class="space-y-3"><div><h2 class="text-2xl font-bold leading-8 text-[var(--foreground)]">銀行對帳</h2><p class="mt-0.5 max-w-5xl text-sm leading-5 text-[var(--muted)]">上傳銀行明細後，系統只會自動配對方向、金額、日期、參考號都對得上的那些筆；同樣金額有好幾筆時不會自動配，會留下來請你確認。</p></div><div class="grid gap-3 xl:grid-cols-[.9fr_1.1fr]"><section data-finance-layer="section" aria-label="示範銀行明細" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4 space-y-4"><label class="block"><span class="mb-0.5 block text-sm font-medium leading-5 text-[var(--foreground)]"><span>對帳期間</span></span><input class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-base leading-5 text-[var(--foreground)] outline-none transition focus:border-[var(--primary)] focus:ring-2 focus:ring-blue-100 md:py-1.5" type="month" value="2026-07" readonly="" tabindex="-1"></label><button type="button" class="w-full rounded-xl border border-[var(--primary)] bg-blue-50 px-4 py-3 text-sm font-semibold text-blue-900" tabindex="-1">已載入 3 筆示範銀行明細</button><p class="text-xs leading-5 text-[var(--muted)]">正式版接受銀行 CSV；原始檔會保留雜湊值與上傳人，重複檔案不會再次匯入。</p><button type="button" class="w-full rounded-xl bg-[var(--primary)] px-4 py-3 text-sm font-semibold text-white disabled:opacity-40" tabindex="-1">開始自動比對</button></section><section data-finance-layer="section" aria-label="對帳原則" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4"><p class="text-xs font-semibold text-[var(--muted)]">對帳原則</p><div class="mt-4 space-y-3 text-sm"><div class="rounded-xl bg-white p-3"><strong>自動配對</strong><p class="mt-1 text-xs text-[var(--muted)]">方向與金額相同、日期在 3 天內，且候選唯一或參考號一致。</p></div><div class="rounded-xl bg-white p-3"><strong>需要人工確認</strong><p class="mt-1 text-xs text-[var(--muted)]">同日同額有兩筆以上；系統列出候選，不替你猜。</p></div><div class="rounded-xl bg-white p-3"><strong>未入帳／待查</strong><p class="mt-1 text-xs text-[var(--muted)]">銀行有款項但帳簿找不到，建立待查事項後才能完成對帳。</p></div></div></section></div><section data-finance-layer="section" aria-label="對帳結果摘要" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4 grid gap-3 sm:grid-cols-3"><div data-finance-layer="panel" data-finance-surface="metric" class="rounded-lg border border-slate-200 bg-[var(--card)] px-3 py-1.5"><p class="text-xs leading-4 text-[var(--muted)]">已配對</p><p class="text-base font-bold leading-5 text-[var(--foreground)]">1 筆</p></div><div data-finance-layer="panel" data-finance-surface="metric" class="rounded-lg border border-slate-200 bg-[var(--card)] px-3 py-1.5"><p class="text-xs leading-4 text-[var(--muted)]">待人工確認</p><p class="text-base font-bold leading-5 text-[var(--foreground)]">1 筆</p></div><div data-finance-layer="panel" data-finance-surface="metric" class="rounded-lg border border-slate-200 bg-[var(--card)] px-3 py-1.5"><p class="text-xs leading-4 text-[var(--muted)]">未入帳／待查</p><p class="text-base font-bold leading-5 text-[var(--foreground)]">1 筆</p></div></section><div class="overflow-x-auto rounded-2xl border border-slate-200" data-ddshow-scroll=""><table class="w-full min-w-[760px] text-left text-sm"><thead class="bg-slate-50 text-xs text-[var(--muted)]"><tr><th class="px-4 py-3">銀行日期／說明</th><th class="px-4 py-3 text-right">金額</th><th class="px-4 py-3">系統結果</th><th class="px-4 py-3">處理</th></tr></thead><tbody><tr class="border-t border-slate-100 align-top"><td class="px-4 py-3"><p class="font-medium">2026-07-05・住戶匯款</p><p class="mt-1 text-xs text-[var(--muted)]">參考號：無</p></td><td class="px-4 py-3 text-right font-semibold text-emerald-700">+NT$ 1,940</td><td class="px-4 py-3"><span class="rounded-full px-2 py-1 text-xs bg-amber-50 text-amber-800">找到 2 個候選</span><p class="mt-2 text-xs">A-101 管理費、A-202 管理費</p></td><td class="px-4 py-3"><button type="button" class="rounded-lg border border-slate-300 px-3 py-2 text-xs font-medium" tabindex="-1">確認配對 A-101</button></td></tr><tr class="border-t border-slate-100 align-top"><td class="px-4 py-3"><p class="font-medium">2026-07-23・匯款 安心機電</p><p class="mt-1 text-xs text-[var(--muted)]">參考號：BANK EXP 001</p></td><td class="px-4 py-3 text-right font-semibold text-rose-700">−NT$ 20,000</td><td class="px-4 py-3"><span class="rounded-full bg-emerald-50 px-2 py-1 text-xs text-emerald-800">自動配對</span><p class="mt-2 text-xs">安心機電付款</p></td><td class="px-4 py-3"></td></tr><tr class="border-t border-slate-100 align-top"><td class="px-4 py-3"><p class="font-medium">2026-07-24・不明扣款</p><p class="mt-1 text-xs text-[var(--muted)]">參考號：BANK-FEE-UNKNOWN</p></td><td class="px-4 py-3 text-right font-semibold text-rose-700">−NT$ 999</td><td class="px-4 py-3"><span class="rounded-full bg-rose-50 px-2 py-1 text-xs text-rose-800">帳簿找不到</span></td><td class="px-4 py-3"><button type="button" class="rounded-lg border border-slate-300 px-3 py-2 text-xs font-medium" tabindex="-1">建立待查事項</button></td></tr></tbody></table></div><div class="rounded-2xl px-4 py-3 text-sm bg-amber-50 text-amber-900">還有差異未處理，系統不會讓本期對帳標示完成。</div></div></section></div></div></div></main><!--$--><!--/$--><!--$--><!--/$--></div>
+<div id="ddshow-toast" class="ddshow-toast" role="status" aria-live="polite"></div>
+<script id="ddshow-tap">(function(){
+var MSG="您尚未取得權限，僅能預覽。",SEL="input:not([type=hidden]),textarea,select,button,a,summary,[role=button],[role=link],[role=checkbox],[role=radio],[role=switch],[role=tab],[role=menuitem],[role=option],[data-ddshow-field]",MS=1000;
+var content=document.querySelector('.ddshow-content'),toast=document.getElementById('ddshow-toast'),timer=0,start=null;
+function isControl(el){if(!el||!content||!content.contains(el))return false;if(el.closest(SEL))return true;var lab=el.closest('label');return !!(lab&&lab.querySelector('input,select,textarea'));}
+function hit(x,y){var top=document.elementFromPoint(x,y);if(!top||!content||!content.contains(top))return false;if(isControl(top))return true;var list=top.querySelectorAll(SEL+',label');for(var i=0;i<list.length;i++){var el=list[i],r=el.getBoundingClientRect();if(r.width&&r.height&&x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom){if(el.tagName!=='LABEL'||el.querySelector('input,select,textarea'))return true;}}return false;}
+function show(){toast.textContent=MSG;toast.classList.add('ddshow-toast-on');clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('ddshow-toast-on');},MS);}
+document.addEventListener('pointerdown',function(e){start=(e.isPrimary&&!(e.button>0))?{x:e.clientX,y:e.clientY,id:e.pointerId}:null;},true);
+document.addEventListener('pointercancel',function(){start=null;},true);
+document.addEventListener('pointerup',function(e){var s=start;start=null;if(!s||s.id!==e.pointerId)return;if(Math.abs(e.clientX-s.x)>10||Math.abs(e.clientY-s.y)>10)return;if(e.target&&e.target.closest&&e.target.closest('.ddshow-bar'))return;if(hit(e.clientX,e.clientY))show();},true);
+})();</script>
 </body>
 </html>
