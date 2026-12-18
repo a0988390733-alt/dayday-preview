@@ -12704,8 +12704,20 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:min-h-11 {
+      min-height: calc(var(--spacing) * 11);
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:w-\[920px\] {
       width: 920px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:w-\[1040px\] {
+      width: 1040px;
     }
   }
 
@@ -12716,8 +12728,32 @@
   }
 
   @media not (min-width: 48rem) {
+    .max-md\:w-max {
+      width: max-content;
+    }
+  }
+
+  @media not (min-width: 48rem) {
     .max-md\:max-w-\[50\%\] {
       max-width: 50%;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:max-w-none {
+      max-width: none;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:min-w-full {
+      min-width: 100%;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:grid-cols-1 {
+      grid-template-columns: repeat(1, minmax(0, 1fr));
     }
   }
 
@@ -12829,6 +12865,12 @@
   @media not (min-width: 48rem) {
     .max-md\:text-\[15px\] {
       font-size: 15px;
+    }
+  }
+
+  @media not (min-width: 48rem) {
+    .max-md\:\[background\:linear-gradient\(to_left\,\#fff_40\%\,transparent\)_right_center\/32px_100\%_no-repeat_local\,radial-gradient\(farthest-side_at_100\%_50\%\,rgb\(0_0_0\/0\.18\)\,transparent\)_right_center\/12px_100\%_no-repeat_scroll\,\#fff\] {
+      background: linear-gradient(to left, #fff 40%, #0000) 100% / 32px 100% no-repeat local, radial-gradient(farthest-side at 100%, #0000002e, #0000) 100% / 12px 100% no-repeat, #fff;
     }
   }
 
