@@ -1493,6 +1493,10 @@
     z-index: 10100;
   }
 
+  .-order-1 {
+    order: calc(1 * -1);
+  }
+
   .order-1 {
     order: 1;
   }
@@ -8525,6 +8529,10 @@
 
   .pl-\[3\.25rem\] {
     padding-left: 3.25rem;
+  }
+
+  .pl-\[52px\] {
+    padding-left: 52px;
   }
 
   .pl-\[60px\] {
@@ -16949,6 +16957,10 @@
     }
   }
 
+  .\[\&\>header\]\:-order-2 > header {
+    order: calc(2 * -1);
+  }
+
   .\[\&\>svg\]\:justify-self-end > svg {
     justify-self: flex-end;
   }
@@ -18300,7 +18312,7 @@ html,body{background:var(--background,#f5f5f7)}
 </style>
 </head>
 <body class="antialiased">
-<nav class="ddshow-bar ddshow-top" aria-label="頁面切換"><a class="ddshow-btn" href="index.html">← 目錄</a><span class="ddshow-center"><span class="ddshow-name">工作總覽</span><span class="ddshow-count">9 / 21</span></span></nav>
+<nav class="ddshow-bar ddshow-top" aria-label="頁面切換"><a class="ddshow-btn" href="index.html">← 目錄</a><span class="ddshow-center"><span class="ddshow-name">工作總覽</span><span class="ddshow-count">10 / 22</span></span></nav>
 <div class="ddshow-content"><main class="min-h-screen bg-[var(--background)] px-4 py-2 md:px-3 md:py-1"><div class="space-y-1.5"><div data-workspace-layout="wide" class="w-full space-y-2"><div class="grid gap-3 max-md:gap-6 lg:grid-cols-[190px_1fr]" style="grid-template-columns: minmax(0px, 1fr) !important;"><section data-finance-layer="page" data-finance-page="home" class="min-w-0 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-3 shadow-sm sm:p-4 max-md:rounded-none max-md:border-0 max-md:bg-transparent max-md:p-0! max-md:shadow-none"><div class="space-y-3 max-md:space-y-6"><div><h2 class="mt-1 text-2xl font-bold text-[var(--foreground)]" data-ddshow-title="">財務工作總覽</h2><p class="mt-2 max-w-2xl text-sm leading-6 text-[var(--muted)]">這一頁列出常用的工作入口。選一項進去，畫面會一步一步帶你填需要的資料；沖帳、餘額與報表的計算由系統處理。</p></div><section data-finance-layer="section" aria-label="快速工作入口" class="rounded-2xl border border-blue-300 bg-[#E2E6EB] p-3 sm:p-4 max-md:rounded-xl max-md:border-[var(--border)] max-md:bg-[var(--card)] max-md:p-4 max-md:border-0! max-md:bg-transparent! max-md:p-0!"><div class="grid gap-3 max-md:gap-6 md:grid-cols-2 xl:grid-cols-4"><div data-finance-layer="panel" data-finance-surface="card" class="rounded-2xl border border-slate-200 bg-[var(--card)] p-4 max-md:rounded-xl max-md:border-[var(--border)]"><h3 class="font-semibold text-[var(--foreground)]">記錄一筆收款</h3><p class="mt-2 min-h-10 text-sm leading-5 text-[var(--muted)] max-md:mt-1 max-md:min-h-0 max-md:leading-6">選住戶、輸入金額，再決定沖哪一期。</p><button type="button" class="mt-4 text-sm font-semibold text-[var(--primary)] max-md:mt-2 max-md:flex max-md:min-h-11 max-md:items-center" tabindex="-1">開始收款 →</button></div><div data-finance-layer="panel" data-finance-surface="card" class="rounded-2xl border border-slate-200 bg-[var(--card)] p-4 max-md:rounded-xl max-md:border-[var(--border)]"><h3 class="font-semibold text-[var(--foreground)]">登記廣告／出租收入</h3><p class="mt-2 min-h-10 text-sm leading-5 text-[var(--muted)] max-md:mt-1 max-md:min-h-0 max-md:leading-6">已收 NT$ 42,000，待收 NT$ 8,400。</p><button type="button" class="mt-4 text-sm font-semibold text-[var(--primary)] max-md:mt-2 max-md:flex max-md:min-h-11 max-md:items-center" tabindex="-1">登記額外收入 →</button></div><div data-finance-layer="panel" data-finance-surface="card" class="rounded-2xl border border-slate-200 bg-[var(--card)] p-4 max-md:rounded-xl max-md:border-[var(--border)]"><h3 class="font-semibold text-[var(--foreground)]">登記支出／廠商款</h3><p class="mt-2 min-h-10 text-sm leading-5 text-[var(--muted)] max-md:mt-1 max-md:min-h-0 max-md:leading-6">選用途、金額與憑證，系統自動帶入科目與核准人。</p><button type="button" class="mt-4 text-sm font-semibold text-[var(--primary)] max-md:mt-2 max-md:flex max-md:min-h-11 max-md:items-center" tabindex="-1">開始登記 →</button></div><div data-finance-layer="panel" data-finance-surface="card" class="rounded-2xl border border-slate-200 bg-[var(--card)] p-4 max-md:rounded-xl max-md:border-[var(--border)]"><h3 class="font-semibold text-[var(--foreground)]">查看未繳</h3><p class="mt-2 min-h-10 text-sm leading-5 text-[var(--muted)] max-md:mt-1 max-md:min-h-0 max-md:leading-6">51 戶有待確認的應收資料。</p><button type="button" class="mt-4 text-sm font-semibold text-[var(--primary)] max-md:mt-2 max-md:flex max-md:min-h-11 max-md:items-center" tabindex="-1">看未繳附表 →</button></div><div data-finance-layer="panel" data-finance-surface="card" class="rounded-2xl border border-slate-200 bg-[var(--card)] p-4 max-md:rounded-xl max-md:border-[var(--border)]"><h3 class="font-semibold text-[var(--foreground)]">產生本期財報</h3><p class="mt-2 min-h-10 text-sm leading-5 text-[var(--muted)] max-md:mt-1 max-md:min-h-0 max-md:leading-6">輸出本期的收支總表 Excel；住戶未繳與廠商應付的明細會接在同一份檔案裡。</p><button type="button" class="mt-4 text-sm font-semibold text-[var(--primary)] max-md:mt-2 max-md:flex max-md:min-h-11 max-md:items-center" tabindex="-1">前往報表 →</button></div></div></section></div></section></div></div></div></main><!--$--><!--/$--><!--$--><!--/$--></div>
 <nav class="ddshow-bar ddshow-bottom" aria-label="上一頁、下一頁"><a class="ddshow-btn ddshow-prev" href="overview.html">← 上一頁</a><a class="ddshow-btn ddshow-next" href="households.html"><span class="ddshow-next-long">下一頁：住戶收費資料 →</span><span class="ddshow-next-short">下一頁 →</span></a></nav>
 <div id="ddshow-toast" class="ddshow-toast" role="status" aria-live="polite"></div>

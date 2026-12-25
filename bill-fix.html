@@ -1493,6 +1493,10 @@
     z-index: 10100;
   }
 
+  .-order-1 {
+    order: calc(1 * -1);
+  }
+
   .order-1 {
     order: 1;
   }
@@ -8525,6 +8529,10 @@
 
   .pl-\[3\.25rem\] {
     padding-left: 3.25rem;
+  }
+
+  .pl-\[52px\] {
+    padding-left: 52px;
   }
 
   .pl-\[60px\] {
@@ -16949,6 +16957,10 @@
     }
   }
 
+  .\[\&\>header\]\:-order-2 > header {
+    order: calc(2 * -1);
+  }
+
   .\[\&\>svg\]\:justify-self-end > svg {
     justify-self: flex-end;
   }
@@ -18294,15 +18306,15 @@ html,body{background:var(--background,#f5f5f7)}
 .ddshow-name{min-width:0;max-width:0;margin-right:0;overflow:hidden;text-overflow:ellipsis;opacity:0;font-size:15px;line-height:20px;font-weight:600;color:#1a1a1a;transition:opacity 150ms ease,max-width 200ms ease,margin-right 200ms ease}
 .ddshow-titled .ddshow-name{max-width:100%;margin-right:8px;opacity:1}
 .ddshow-count{flex:none;font-size:14px;line-height:20px;color:#6b7280;font-variant-numeric:tabular-nums}
-@container ddshow-bottom (max-width:290px){.ddshow-next-long{display:none}.ddshow-next-short{display:inline}}
+@container ddshow-bottom (max-width:260px){.ddshow-next-long{display:none}.ddshow-next-short{display:inline}}
 .ddshow-toast{position:fixed;left:50%;bottom:calc(56px + env(safe-area-inset-bottom, 0px));transform:translateX(-50%);z-index:2147483646;box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:max-content;max-width:calc(100vw - 32px);min-height:48px;padding:14px 16px;border-radius:12px;background:#1f2937;color:#fff;font-size:15px;line-height:20px;font-weight:500;text-align:center;font-family:ui-sans-serif,system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.2);opacity:0;visibility:hidden;pointer-events:none;transition:opacity 150ms ease,visibility 0s linear 150ms}
 .ddshow-toast.ddshow-toast-on{opacity:1;visibility:visible;transition:opacity 150ms ease,visibility 0s}
 </style>
 </head>
 <body class="antialiased">
-<nav class="ddshow-bar ddshow-top" aria-label="頁面切換"><a class="ddshow-btn" href="index.html">← 目錄</a><span class="ddshow-center"><span class="ddshow-name">修改繳費單</span><span class="ddshow-count">6 / 21</span></span></nav>
+<nav class="ddshow-bar ddshow-top" aria-label="頁面切換"><a class="ddshow-btn" href="index.html">← 目錄</a><span class="ddshow-center"><span class="ddshow-name">修改繳費單</span><span class="ddshow-count">6 / 22</span></span></nav>
 <div class="ddshow-content"><div data-preview-page="bill-fix"><main class="mx-auto grid w-full max-w-[1400px] grid-cols-[minmax(0,1fr)] gap-2 px-4 pb-12 pt-6 max-md:gap-6"><header class="grid gap-1"><div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 max-md:gap-y-6"><h1 class="text-xl font-semibold leading-7 max-md:text-2xl max-md:font-bold max-md:leading-8" data-ddshow-title="">修改繳費單</h1><div class="flex flex-wrap items-center gap-2 max-md:grid max-md:w-full max-md:grid-cols-[minmax(0,1fr)] max-md:*:w-full max-md:rounded-[12px] max-md:border max-md:border-[var(--border)] max-md:bg-[var(--card)] max-md:p-4"><div class="relative w-80"><input type="search" role="combobox" aria-label="戶別" aria-expanded="false" aria-controls="_R_d2pbn5ritqbn5ralb_" placeholder="序號、客戶編號或姓名" class="h-11 w-full rounded-lg border border-[var(--border)] bg-white px-3 text-sm leading-5 text-slate-900 disabled:opacity-50" data-testid="receipt-household" value="序號 235・D0216・林○○" readonly="" tabindex="-1"></div><select aria-label="月份" class="h-11 rounded-lg border border-[var(--border)] bg-white px-3 text-sm leading-5 disabled:opacity-50 text-slate-900" data-testid="billfix-period" tabindex="-1"><option value="2026-12">115 年 12 月</option><option value="2026-11" selected="">115 年 11 月</option><option value="2026-10">115 年 10 月</option><option value="2026-09">115 年 9 月</option><option value="2026-08">115 年 8 月</option><option value="2026-07">115 年 7 月</option><option value="2026-06">115 年 6 月</option><option value="2026-05">115 年 5 月</option><option value="2026-04">115 年 4 月</option><option value="2026-03">115 年 3 月</option><option value="2026-02">115 年 2 月</option><option value="2026-01">115 年 1 月</option><option value="2025-12">114 年 12 月</option></select><select aria-label="到哪個月" class="h-11 rounded-lg border border-[var(--border)] bg-white px-3 text-sm leading-5 disabled:opacity-50 text-[var(--muted)]" data-testid="billfix-to" tabindex="-1"><option value="" selected="">到哪個月（可不填）</option><option value="2026-12">到 115 年 12 月</option><option value="2026-11">到 115 年 11 月</option><option value="2026-10">到 115 年 10 月</option><option value="2026-09">到 115 年 9 月</option><option value="2026-08">到 115 年 8 月</option><option value="2026-07">到 115 年 7 月</option><option value="2026-06">到 115 年 6 月</option><option value="2026-05">到 115 年 5 月</option><option value="2026-04">到 115 年 4 月</option><option value="2026-03">到 115 年 3 月</option><option value="2026-02">到 115 年 2 月</option><option value="2026-01">到 115 年 1 月</option><option value="2025-12">到 114 年 12 月</option></select><label class="flex h-11 items-center gap-2 rounded-lg border border-[var(--border)] bg-white px-3 text-sm leading-5 text-slate-900 focus-within:outline-2 focus-within:outline-blue-600 has-[:disabled]:opacity-50"><span class="shrink-0">截止日期</span><input type="date" min="2026-12-25" max="2027-12-25" class="h-10 min-w-0 flex-1 bg-transparent text-sm leading-5 text-slate-900 outline-none" data-testid="billfix-due" value="2026-12-31" readonly="" tabindex="-1"></label><button type="button" class="inline-flex items-center justify-center gap-2 font-medium transition-colors rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] disabled:opacity-50 bg-[var(--primary)] text-white hover:bg-[var(--primary-hover)] px-4 py-2 text-sm min-h-11 w-44" data-testid="billfix-go" tabindex="-1">查合庫、準備改期限</button></div></div></header><section aria-label="這個功能怎麼運作" class="mt-14 max-md:mt-10 md:[.gap-4&gt;&amp;]:mt-12  min-w-0 border-t border-[var(--border)] pt-6 text-[13px] leading-6 text-slate-600 max-md:text-sm max-md:leading-6 print:hidden" data-testid="how-it-works"><div class="grid max-w-[1080px] gap-4 text-pretty"><div><h2 class="m-0 font-semibold text-slate-700">這個功能怎麼運作</h2><p class="m-0">繳費單上的超商條碼有期限，過了期限，住戶拿去超商就不能繳。遇到晚繳的住戶，可以在這一頁把超商的繳費期限往後改，再拿到一張新的繳費單。欠了好幾個月的，也可以選從哪個月到哪個月，一次把中間還沒繳的都改好，合成一份。</p></div><ol class="m-0 grid list-none gap-2 p-0"><li class="grid grid-cols-[24px_minmax(0,1fr)]"><span class="tabular-nums">1</span><span>先選住戶和月份。只改一個月，填第一格就好；要改好幾個月，就在第二格填到哪個月。最後選新的截止日期。日期會先填這個月的最後一天，您可以自己改。</span></li><li class="grid grid-cols-[24px_minmax(0,1fr)]"><span class="tabular-nums">2</span><span>系統打開合庫的繳費單網站，由您登入。登入以後系統會自己往下做，您不用再回來按。</span></li><li class="grid grid-cols-[24px_minmax(0,1fr)]"><span class="tabular-nums">3</span><span>系統找到那一戶那個月的繳費單，核對客戶編號、費用、期限、金額和條碼，確定是同一張，然後先停下來。選了好幾個月的話，系統會把中間還沒繳的每一張都找出來。這時候合庫上的資料一個字都還沒有改。</span></li><li class="grid grid-cols-[24px_minmax(0,1fr)]"><span class="tabular-nums">4</span><span>畫面會寫出每一張單的金額、原本的期限和要改成哪一天，期限本來就夠的會寫不用改。已經繳過的月份、合庫裡沒有單的月份，也會寫在下面。您看過沒有錯，按一次〔確認修改〕，系統才真的去改。</span></li><li class="grid grid-cols-[24px_minmax(0,1fr)]"><span class="tabular-nums">5</span><span>改以前，系統會再看一次那張單，確定這段時間沒有別人改過、住戶也還沒有繳。接著只換掉超商的繳費期限，金額和其他欄位都不動。選了好幾個月的話，就照月份的順序，一張一張這樣做。</span></li><li class="grid grid-cols-[24px_minmax(0,1fr)]"><span class="tabular-nums">6</span><span>改好以後，系統會在合庫的修改紀錄、繳費單清單和那一張單上各查一次，三個地方都是新的期限，才算改成功。</span></li><li class="grid grid-cols-[24px_minmax(0,1fr)]"><span class="tabular-nums">7</span><span>好幾個月裡如果有一張沒有改好，畫面會寫出是哪個月、為什麼；合庫沒有回應的時候，系統會先停下來，後面的單都不碰。您按〔再做剩下的〕，系統只做還沒好的，已經改好的不會再改一次。</span></li><li class="grid grid-cols-[24px_minmax(0,1fr)]"><span class="tabular-nums">8</span><span>最後系統從合庫印出新的繳費單，選了好幾個月的會照月份的順序合成一份 PDF。您可以直接列印、存成 PDF，或是從社區的官方 LINE 傳給住戶。</span></li></ol><div><h2 class="m-0 font-semibold text-slate-700">系統不會自己做的事</h2><p class="m-0">您沒有按〔確認修改〕，系統就不會去改合庫的單；放著十五分鐘沒有按，就會自己取消。已經繳過的單、合庫裡找不到的單，系統都不會動，只會在畫面上說明原因。登入合庫一定由您自己來，系統不碰帳號和密碼。新的繳費單也要您看過傳給誰、按了確認，才會傳給住戶。</p></div></div></section></main></div><!--$--><!--/$--><!--$--><!--/$--></div>
-<nav class="ddshow-bar ddshow-bottom" aria-label="上一頁、下一頁"><a class="ddshow-btn ddshow-prev" href="receipt.html">← 上一頁</a><a class="ddshow-btn ddshow-next" href="consult.html"><span class="ddshow-next-long">下一頁：社區財務諮詢 →</span><span class="ddshow-next-short">下一頁 →</span></a></nav>
+<nav class="ddshow-bar ddshow-bottom" aria-label="上一頁、下一頁"><a class="ddshow-btn ddshow-prev" href="receipt.html">← 上一頁</a><a class="ddshow-btn ddshow-next" href="legal-letters.html"><span class="ddshow-next-long">下一頁：存證信函 →</span><span class="ddshow-next-short">下一頁 →</span></a></nav>
 <div id="ddshow-toast" class="ddshow-toast" role="status" aria-live="polite"></div>
 <script id="ddshow-tap">(function(){
 var MSG="您尚未取得權限，僅能預覽。",SEL="input:not([type=hidden]),textarea,select,button,a,summary,[role=button],[role=link],[role=checkbox],[role=radio],[role=switch],[role=tab],[role=menuitem],[role=option],[data-ddshow-field]",MS=1000;
